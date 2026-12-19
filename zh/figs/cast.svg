@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 590" width="540" height="590" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',sans-serif">
+<title>主角与攻略对象</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D27A9E"/></marker><marker id="arrL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8E78C2"/></marker><marker id="arrM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5E9F87"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#CF8E6C"/></marker></defs>
+<rect x="0.0" y="0.0" width="540.0" height="590.0" rx="16" fill="#FFF9FC"/>
+<text x="270.0" y="38.0" font-size="18" fill="#4A3A4E" font-weight="bold" text-anchor="middle">主角 × 攻略对象（周目编号、结局数、绕道数）</text>
+<rect x="120.0" y="64.0" width="125.3" height="30.0" rx="8" fill="#ECE5F8"/>
+<text x="182.7" y="85.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="middle">渚砂</text>
+<rect x="253.3" y="64.0" width="125.3" height="30.0" rx="8" fill="#ECE5F8"/>
+<text x="316.0" y="85.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="middle">光莉</text>
+<rect x="386.7" y="64.0" width="125.3" height="30.0" rx="8" fill="#ECE5F8"/>
+<text x="449.3" y="85.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="middle">绊奈</text>
+<text x="104.0" y="132.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="end">静马</text>
+<rect x="120.0" y="106.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="130.0" y="129.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T01:渚砂:静马">T01</text>
+<text x="235.3" y="124.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T01:4">结局 4</text>
+<text x="235.3" y="139.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T01:4">绕道 4</text>
+<rect x="253.3" y="106.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="263.3" y="129.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T10:光莉:静马">T10</text>
+<text x="368.7" y="124.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T10:3">结局 3</text>
+<text x="368.7" y="139.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T10:2">绕道 2</text>
+<rect x="386.7" y="106.0" width="125.3" height="42.0" rx="10" fill="#E1F2EB" stroke="#5E9F87" stroke-width="1.5"/>
+<text x="396.7" y="129.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T19:绊奈:静马">T19</text>
+<text x="502.0" y="124.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T19:4">结局 4</text>
+<text x="502.0" y="139.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T19:5">绕道 5</text>
+<text x="104.0" y="182.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="end">千代</text>
+<rect x="120.0" y="156.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="130.0" y="179.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T02:渚砂:千代">T02</text>
+<text x="235.3" y="174.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T02:3">结局 3</text>
+<text x="235.3" y="189.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T02:0">绕道 0</text>
+<rect x="253.3" y="156.0" width="125.3" height="42.0" rx="10" fill="#E1F2EB" stroke="#5E9F87" stroke-width="1.5"/>
+<text x="263.3" y="179.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T11:光莉:千代">T11</text>
+<text x="368.7" y="174.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T11:4">结局 4</text>
+<text x="368.7" y="189.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T11:2">绕道 2</text>
+<rect x="386.7" y="156.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="396.7" y="179.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T20:绊奈:千代">T20</text>
+<text x="502.0" y="174.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T20:3">结局 3</text>
+<text x="502.0" y="189.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T20:0">绕道 0</text>
+<text x="104.0" y="232.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="end">玉青</text>
+<rect x="120.0" y="206.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="130.0" y="229.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T03:渚砂:玉青">T03</text>
+<text x="235.3" y="224.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T03:1">结局 1</text>
+<text x="235.3" y="239.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T03:6">绕道 6</text>
+<rect x="253.3" y="206.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="263.3" y="229.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T12:光莉:玉青">T12</text>
+<text x="368.7" y="224.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T12:3">结局 3</text>
+<text x="368.7" y="239.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T12:5">绕道 5</text>
+<rect x="386.7" y="206.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="396.7" y="229.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T21:绊奈:玉青">T21</text>
+<text x="502.0" y="224.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T21:2">结局 2</text>
+<text x="502.0" y="239.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T21:1">绕道 1</text>
+<text x="104.0" y="282.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="end">天音</text>
+<rect x="120.0" y="256.0" width="125.3" height="42.0" rx="10" fill="#E1F2EB" stroke="#5E9F87" stroke-width="1.5"/>
+<text x="130.0" y="279.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T04:渚砂:天音">T04</text>
+<text x="235.3" y="274.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T04:2">结局 2</text>
+<text x="235.3" y="289.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T04:1">绕道 1</text>
+<rect x="253.3" y="256.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="263.3" y="279.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T13:光莉:天音">T13</text>
+<text x="368.7" y="274.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T13:2">结局 2</text>
+<text x="368.7" y="289.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T13:0">绕道 0</text>
+<rect x="386.7" y="256.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="396.7" y="279.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T22:绊奈:天音">T22</text>
+<text x="502.0" y="274.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T22:2">结局 2</text>
+<text x="502.0" y="289.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T22:0">绕道 0</text>
+<text x="104.0" y="332.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="end">蕾</text>
+<rect x="120.0" y="306.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="130.0" y="329.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T05:渚砂:蕾">T05</text>
+<text x="235.3" y="324.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T05:1">结局 1</text>
+<text x="235.3" y="339.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T05:0">绕道 0</text>
+<rect x="253.3" y="306.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="263.3" y="329.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T14:光莉:蕾">T14</text>
+<text x="368.7" y="324.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T14:4">结局 4</text>
+<text x="368.7" y="339.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T14:2">绕道 2</text>
+<rect x="386.7" y="306.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="396.7" y="329.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T23:绊奈:蕾">T23</text>
+<text x="502.0" y="324.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T23:2">结局 2</text>
+<text x="502.0" y="339.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T23:1">绕道 1</text>
+<text x="104.0" y="382.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="end">夜夜</text>
+<rect x="120.0" y="356.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="130.0" y="379.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T06:渚砂:夜夜">T06</text>
+<text x="235.3" y="374.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T06:3">结局 3</text>
+<text x="235.3" y="389.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T06:7">绕道 7</text>
+<rect x="253.3" y="356.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="263.3" y="379.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T15:光莉:夜夜">T15</text>
+<text x="368.7" y="374.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T15:2">结局 2</text>
+<text x="368.7" y="389.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T15:1">绕道 1</text>
+<rect x="386.7" y="356.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="396.7" y="379.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T24:绊奈:夜夜">T24</text>
+<text x="502.0" y="374.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T24:2">结局 2</text>
+<text x="502.0" y="389.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T24:2">绕道 2</text>
+<text x="104.0" y="432.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="end">千华留</text>
+<rect x="120.0" y="406.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="130.0" y="429.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T07:渚砂:千华留">T07</text>
+<text x="235.3" y="424.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T07:2">结局 2</text>
+<text x="235.3" y="439.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T07:0">绕道 0</text>
+<rect x="253.3" y="406.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="263.3" y="429.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T16:光莉:千华留">T16</text>
+<text x="368.7" y="424.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T16:2">结局 2</text>
+<text x="368.7" y="439.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T16:0">绕道 0</text>
+<rect x="386.7" y="406.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="396.7" y="429.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T25:绊奈:千华留">T25</text>
+<text x="502.0" y="424.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T25:2">结局 2</text>
+<text x="502.0" y="439.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T25:0">绕道 0</text>
+<text x="104.0" y="482.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="end">笼女</text>
+<rect x="120.0" y="456.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="130.0" y="479.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T08:渚砂:笼女">T08</text>
+<text x="235.3" y="474.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T08:2">结局 2</text>
+<text x="235.3" y="489.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T08:0">绕道 0</text>
+<rect x="253.3" y="456.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="263.3" y="479.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T17:光莉:笼女">T17</text>
+<text x="368.7" y="474.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T17:2">结局 2</text>
+<text x="368.7" y="489.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T17:0">绕道 0</text>
+<rect x="386.7" y="456.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="396.7" y="479.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T26:绊奈:笼女">T26</text>
+<text x="502.0" y="474.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T26:2">结局 2</text>
+<text x="502.0" y="489.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T26:4">绕道 4</text>
+<text x="104.0" y="532.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="end">柠檬</text>
+<rect x="120.0" y="506.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="130.0" y="529.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T09:渚砂:柠檬">T09</text>
+<text x="235.3" y="524.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T09:2">结局 2</text>
+<text x="235.3" y="539.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T09:1">绕道 1</text>
+<rect x="253.3" y="506.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="263.3" y="529.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T18:光莉:柠檬">T18</text>
+<text x="368.7" y="524.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T18:2">结局 2</text>
+<text x="368.7" y="539.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T18:0">绕道 0</text>
+<rect x="386.7" y="506.0" width="125.3" height="42.0" rx="10" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="396.7" y="529.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="pair:T27:绊奈:柠檬">T27</text>
+<text x="502.0" y="524.0" font-size="13" fill="#4A3A4E" font-weight="normal" text-anchor="end" data-ref="ends:T27:2">结局 2</text>
+<text x="502.0" y="539.0" font-size="12" fill="#86768A" font-weight="normal" text-anchor="end" data-ref="detours:T27:3">绕道 3</text>
+<rect x="24.0" y="554.0" width="16.0" height="16.0" rx="4" fill="#FBE3EC" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="46.0" y="567.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start">周目</text>
+<rect x="90.0" y="554.0" width="16.0" height="16.0" rx="4" fill="#E1F2EB" stroke="#5E9F87" stroke-width="1.5"/>
+<text x="112.0" y="567.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start">含普通结局分支</text>
+</svg>

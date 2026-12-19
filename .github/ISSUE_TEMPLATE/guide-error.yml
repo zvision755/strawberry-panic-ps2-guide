@@ -1,0 +1,54 @@
+name: 攻略纠错 / 攻略の誤り報告
+description: 按攻略操作，游戏中的选项或结果与攻略不符 / 攻略どおりに進めても表示や結果が異なる場合
+labels: ["guide-error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        汉化补丁本身的问题（文字错误、乱码、卡死等）请不要在这里提交，请按汉化补丁附带的《问题反馈模板》通过 B站私信反馈。
+        日本語でのご報告を歓迎します。わかる範囲でご記入ください。
+  - type: input
+    id: route
+    attributes:
+      label: 路线编号 / ルート番号
+      placeholder: 例：T15
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 模式 / モード
+      options:
+        - 女孩模式 / 女の子モード
+        - 男孩模式 / 男の子モード
+        - 不清楚 / 不明
+    validations:
+      required: true
+  - type: dropdown
+    id: version
+    attributes:
+      label: 游戏版本 / ゲームのバージョン
+      options:
+        - 日文原版 / オリジナル版（日本語）
+        - 中文汉化版 / 中国語パッチ版
+  - type: input
+    id: step
+    attributes:
+      label: 步骤或存档点 / 手順またはセーブポイント
+      placeholder: 例：第 61 步 / 手順61 / T15-61
+  - type: textarea
+    id: expected
+    attributes:
+      label: 攻略写的 / 攻略の記載
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果 / 実際の結果
+      description: 游戏中实际出现的选项，或到达的结局、CG / 実際に表示された選択肢、到達したエンディング・CG
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: 截图 / スクリーンショット
+      description: 可直接粘贴图片 / 画像を貼り付けられます

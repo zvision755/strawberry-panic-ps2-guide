@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 212" width="540" height="212" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo','Noto Sans CJK JP','Noto Sans JP',sans-serif">
+<title>T05 ルート分岐</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D27A9E"/></marker><marker id="arrL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8E78C2"/></marker><marker id="arrM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5E9F87"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#CF8E6C"/></marker></defs>
+<rect x="0.0" y="0.0" width="540.0" height="212.0" rx="16" fill="#FFF9FC"/>
+<text x="24.0" y="38.0" font-size="19" fill="#4A3A4E" font-weight="bold" text-anchor="start">T05 渚砂 × 蕾</text>
+<text x="516.0" y="38.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="end">女の子モード</text>
+<rect x="24.0" y="60.0" width="132.4" height="34.0" rx="17" fill="#ECE5F8" stroke="#8E78C2" stroke-width="1.5"/>
+<text x="90.2" y="82.0" font-size="14" fill="#4A3A4E" font-weight="normal" text-anchor="middle">開始（手順1）</text>
+<line x1="44.0" y1="94.0" x2="44.0" y2="110.0" stroke="#D27A9E" stroke-width="4"/>
+<path d="M36,108 L52,108 L44,122 z" fill="#D27A9E"/>
+<rect x="24.0" y="124.0" width="492.0" height="44.0" rx="12" fill="#FBE3EC" stroke="#D27A9E" stroke-width="2.5"/>
+<rect x="28.0" y="128.0" width="484.0" height="36.0" rx="9" fill="none" stroke="#D27A9E" stroke-width="0.8"/>
+<text x="40.0" y="152.0" font-size="15" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="mainend:E10:77">メインルート完走（全77手順）→ E10 エピローグ</text>
+<text x="504.0" y="152.0" font-size="11.5" fill="#D27A9E" font-weight="bold" text-anchor="end">ルートの最後</text>
+<rect x="24.0" y="178.0" width="16.0" height="16.0" rx="4" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="46.0" y="191.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start">エピローグ（ルートの最後）</text>
+</svg>

@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 584" width="540" height="584" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',sans-serif">
+<title>CG 鉴赏获得方式</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D27A9E"/></marker><marker id="arrL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8E78C2"/></marker><marker id="arrM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5E9F87"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#CF8E6C"/></marker></defs>
+<rect x="0.0" y="0.0" width="540.0" height="584.0" rx="16" fill="#FFF9FC"/>
+<text x="270.0" y="38.0" font-size="18" fill="#4A3A4E" font-weight="bold" text-anchor="middle">CG 鉴赏第 1–5 页（女孩模式）</text>
+<text x="109.2" y="76.0" font-size="14" fill="#4A3A4E" font-weight="bold" text-anchor="middle">第 1 页</text>
+<text x="199.6" y="76.0" font-size="14" fill="#4A3A4E" font-weight="bold" text-anchor="middle">第 2 页</text>
+<text x="290.0" y="76.0" font-size="14" fill="#4A3A4E" font-weight="bold" text-anchor="middle">第 3 页</text>
+<text x="380.4" y="76.0" font-size="14" fill="#4A3A4E" font-weight="bold" text-anchor="middle">第 4 页</text>
+<text x="470.8" y="76.0" font-size="14" fill="#4A3A4E" font-weight="bold" text-anchor="middle">第 5 页</text>
+<text x="54.0" y="113.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="end">1</text>
+<rect x="67.0" y="89.0" width="84.4" height="40.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="72.0" y="106.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:1-1">T06</text>
+<text x="145.4" y="105.0" font-size="12" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕</text>
+<text x="72.0" y="123.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:1-1">7000–02</text>
+<rect x="157.4" y="89.0" width="84.4" height="40.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="162.4" y="106.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:2-1">T03</text>
+<text x="235.8" y="105.0" font-size="12" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕</text>
+<text x="162.4" y="123.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:2-1">7100–01</text>
+<rect x="247.8" y="89.0" width="84.4" height="40.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="252.8" y="106.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:3-1">T06</text>
+<text x="326.2" y="105.0" font-size="12" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕</text>
+<text x="252.8" y="123.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:3-1">7050</text>
+<rect x="338.2" y="89.0" width="84.4" height="40.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="343.2" y="106.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:4-1">T11</text>
+<text x="416.6" y="105.0" font-size="12" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕</text>
+<text x="343.2" y="123.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:4-1">7150–51</text>
+<rect x="428.6" y="89.0" width="84.4" height="40.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="433.6" y="106.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:5-1">T12</text>
+<text x="507.0" y="105.0" font-size="12" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕</text>
+<text x="433.6" y="123.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:5-1">7250–51</text>
+<text x="54.0" y="159.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="end">2</text>
+<rect x="67.0" y="135.0" width="84.4" height="40.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="72.0" y="152.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:1-2">T06</text>
+<text x="145.4" y="151.0" font-size="12" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕</text>
+<text x="72.0" y="169.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:1-2">7003</text>
+<rect x="157.4" y="135.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="162.4" y="152.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:2-2">T03</text>
+<text x="235.8" y="151.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="162.4" y="169.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:2-2">7102</text>
+<rect x="247.8" y="135.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="252.8" y="152.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:3-2">T02</text>
+<text x="326.2" y="151.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="252.8" y="169.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:3-2">7051</text>
+<rect x="338.2" y="135.0" width="84.4" height="40.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="343.2" y="152.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:4-2">T10</text>
+<text x="416.6" y="151.0" font-size="12" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕</text>
+<text x="343.2" y="169.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:4-2">7152–53</text>
+<rect x="428.6" y="135.0" width="84.4" height="40.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="433.6" y="152.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:5-2">T15</text>
+<text x="507.0" y="151.0" font-size="12" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕</text>
+<text x="433.6" y="169.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:5-2">7252</text>
+<text x="54.0" y="205.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="end">3</text>
+<rect x="67.0" y="181.0" width="84.4" height="40.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="72.0" y="198.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:1-3">T01</text>
+<text x="145.4" y="197.0" font-size="12" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕</text>
+<text x="72.0" y="215.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:1-3">7004–05</text>
+<rect x="157.4" y="181.0" width="84.4" height="40.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="162.4" y="198.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:2-3">T03</text>
+<text x="235.8" y="197.0" font-size="12" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕</text>
+<text x="162.4" y="215.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:2-3">7103–04</text>
+<rect x="247.8" y="181.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="252.8" y="198.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:3-3">T02</text>
+<text x="326.2" y="197.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="252.8" y="215.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:3-3">7052–55</text>
+<rect x="338.2" y="181.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="343.2" y="198.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:4-3">T13</text>
+<text x="416.6" y="197.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="343.2" y="215.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:4-3">7154</text>
+<rect x="428.6" y="181.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="433.6" y="198.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:5-3">T15</text>
+<text x="507.0" y="197.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="433.6" y="215.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:5-3">7253</text>
+<text x="54.0" y="251.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="end">4</text>
+<rect x="67.0" y="227.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="72.0" y="244.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:1-4">T10</text>
+<text x="145.4" y="243.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="72.0" y="261.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:1-4">7012–13</text>
+<rect x="157.4" y="227.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="162.4" y="244.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:2-4">T12等</text>
+<text x="235.8" y="243.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="162.4" y="261.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:2-4">7109–10</text>
+<rect x="247.8" y="227.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="252.8" y="244.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:3-4">T11</text>
+<text x="326.2" y="243.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="252.8" y="261.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:3-4">7060–61</text>
+<rect x="338.2" y="227.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="343.2" y="244.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:4-4">T22</text>
+<text x="416.6" y="243.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="343.2" y="261.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:4-4">7160–61</text>
+<rect x="428.6" y="227.0" width="84.4" height="40.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="433.6" y="244.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:5-4">T24</text>
+<text x="507.0" y="243.0" font-size="12" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕</text>
+<text x="433.6" y="261.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:5-4">7258–59</text>
+<text x="54.0" y="297.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="end">5</text>
+<rect x="67.0" y="273.0" width="84.4" height="40.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="72.0" y="290.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:1-5">T19</text>
+<text x="145.4" y="289.0" font-size="12" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕</text>
+<text x="72.0" y="307.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:1-5">7016–17</text>
+<rect x="157.4" y="273.0" width="84.4" height="40.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="162.4" y="290.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:2-5">T21</text>
+<text x="235.8" y="289.0" font-size="12" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕</text>
+<text x="162.4" y="307.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:2-5">7112</text>
+<rect x="247.8" y="273.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="252.8" y="290.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:3-5">T20</text>
+<text x="326.2" y="289.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="252.8" y="307.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:3-5">7063</text>
+<rect x="338.2" y="273.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="343.2" y="290.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:4-5">T04</text>
+<text x="416.6" y="289.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="343.2" y="307.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:4-5">7164–65</text>
+<rect x="428.6" y="273.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="433.6" y="290.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:5-5">T06</text>
+<text x="507.0" y="289.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="433.6" y="307.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:5-5">7262</text>
+<text x="54.0" y="343.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="end">6</text>
+<rect x="67.0" y="319.0" width="84.4" height="40.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="72.0" y="336.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:1-6">T01</text>
+<text x="145.4" y="335.0" font-size="12" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕</text>
+<text x="72.0" y="353.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:1-6">7006–07</text>
+<rect x="157.4" y="319.0" width="84.4" height="40.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="162.4" y="336.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:2-6">T03</text>
+<text x="235.8" y="335.0" font-size="12" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕</text>
+<text x="162.4" y="353.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:2-6">7105–06</text>
+<rect x="247.8" y="319.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="252.8" y="336.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:3-6">T02</text>
+<text x="326.2" y="335.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="252.8" y="353.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:3-6">7056–57</text>
+<rect x="338.2" y="319.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="343.2" y="336.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:4-6">T13</text>
+<text x="416.6" y="335.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="343.2" y="353.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:4-6">7155</text>
+<rect x="428.6" y="319.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="433.6" y="336.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:5-6">T15</text>
+<text x="507.0" y="335.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="433.6" y="353.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:5-6">7254</text>
+<text x="54.0" y="389.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="end">7</text>
+<rect x="67.0" y="365.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="72.0" y="382.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:1-7">T01</text>
+<text x="145.4" y="381.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="72.0" y="399.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:1-7">7008–09</text>
+<rect x="157.4" y="365.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="162.4" y="382.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:2-7">T03</text>
+<text x="235.8" y="381.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="162.4" y="399.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:2-7">7107</text>
+<rect x="247.8" y="365.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="252.8" y="382.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:3-7">T02</text>
+<text x="326.2" y="381.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="252.8" y="399.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:3-7">7058</text>
+<rect x="338.2" y="365.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="343.2" y="382.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:4-7">T13</text>
+<text x="416.6" y="381.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="343.2" y="399.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:4-7">7156–57</text>
+<rect x="428.6" y="365.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="433.6" y="382.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:5-7">T15</text>
+<text x="507.0" y="381.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="433.6" y="399.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:5-7">7255</text>
+<text x="54.0" y="435.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="end">8</text>
+<rect x="67.0" y="411.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="72.0" y="428.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:1-8">T01</text>
+<text x="145.4" y="427.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="72.0" y="445.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:1-8">7010–11</text>
+<rect x="157.4" y="411.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="162.4" y="428.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:2-8">T03</text>
+<text x="235.8" y="427.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="162.4" y="445.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:2-8">7108</text>
+<rect x="247.8" y="411.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="252.8" y="428.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:3-8">T02</text>
+<text x="326.2" y="427.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="252.8" y="445.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:3-8">7059</text>
+<rect x="338.2" y="411.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="343.2" y="428.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:4-8">T13</text>
+<text x="416.6" y="427.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="343.2" y="445.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:4-8">7158–59</text>
+<rect x="428.6" y="411.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="433.6" y="428.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:5-8">T15</text>
+<text x="507.0" y="427.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="433.6" y="445.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:5-8">7256–57</text>
+<text x="54.0" y="481.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="end">9</text>
+<rect x="67.0" y="457.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="72.0" y="474.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:1-9">T10</text>
+<text x="145.4" y="473.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="72.0" y="491.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:1-9">7014–15</text>
+<rect x="157.4" y="457.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="162.4" y="474.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:2-9">T12</text>
+<text x="235.8" y="473.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="162.4" y="491.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:2-9">7111</text>
+<rect x="247.8" y="457.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="252.8" y="474.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:3-9">T11</text>
+<text x="326.2" y="473.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="252.8" y="491.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:3-9">7062</text>
+<rect x="338.2" y="457.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="343.2" y="474.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:4-9">T22</text>
+<text x="416.6" y="473.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="343.2" y="491.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:4-9">7162–63</text>
+<rect x="428.6" y="457.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="433.6" y="474.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:5-9">T24</text>
+<text x="507.0" y="473.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="433.6" y="491.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:5-9">7260–61</text>
+<text x="54.0" y="527.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="end">10</text>
+<rect x="67.0" y="503.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="72.0" y="520.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:1-10">T19</text>
+<text x="145.4" y="519.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="72.0" y="537.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:1-10">7018–19</text>
+<rect x="157.4" y="503.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="162.4" y="520.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:2-10">T21</text>
+<text x="235.8" y="519.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="162.4" y="537.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:2-10">7113</text>
+<rect x="247.8" y="503.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="252.8" y="520.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:3-10">T20</text>
+<text x="326.2" y="519.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="252.8" y="537.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:3-10">7064</text>
+<rect x="338.2" y="503.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="343.2" y="520.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:4-10">T04</text>
+<text x="416.6" y="519.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="343.2" y="537.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:4-10">7166</text>
+<rect x="428.6" y="503.0" width="84.4" height="40.0" rx="8" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="433.6" y="520.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="slot:5-10">T06</text>
+<text x="507.0" y="519.0" font-size="12" fill="#D27A9E" font-weight="normal" text-anchor="end">主</text>
+<text x="433.6" y="537.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="slotcg:5-10">7263–64</text>
+<rect x="24.0" y="550.0" width="16.0" height="16.0" rx="4" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="46.0" y="563.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start">主＝主线</text>
+<rect x="116.0" y="550.0" width="16.0" height="16.0" rx="4" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="138.0" y="563.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start">绕＝绕道</text>
+</svg>

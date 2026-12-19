@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 386" width="540" height="386" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo','Noto Sans CJK JP','Noto Sans JP',sans-serif">
+<title>T15 ルート分岐</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D27A9E"/></marker><marker id="arrL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8E78C2"/></marker><marker id="arrM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5E9F87"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#CF8E6C"/></marker></defs>
+<rect x="0.0" y="0.0" width="540.0" height="386.0" rx="16" fill="#FFF9FC"/>
+<text x="24.0" y="38.0" font-size="19" fill="#4A3A4E" font-weight="bold" text-anchor="start">T15 光莉 × 夜々</text>
+<text x="516.0" y="38.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="end">女の子モード</text>
+<rect x="24.0" y="60.0" width="132.4" height="34.0" rx="17" fill="#ECE5F8" stroke="#8E78C2" stroke-width="1.5"/>
+<text x="90.2" y="82.0" font-size="14" fill="#4A3A4E" font-weight="normal" text-anchor="middle">開始（手順1）</text>
+<line x1="44.0" y1="94.0" x2="44.0" y2="262.0" stroke="#D27A9E" stroke-width="4"/>
+<path d="M36,260 L52,260 L44,274 z" fill="#D27A9E"/>
+<circle cx="44" cy="122" r="9" fill="#FFFFFF" stroke="#D27A9E" stroke-width="3"/>
+<text x="64.0" y="127.0" font-size="15" fill="#D27A9E" font-weight="bold" text-anchor="start" data-ref="save:T15-61">セーブ T15-61</text>
+<text x="182.0" y="127.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="savewhen:T15-61">手順61の直前 · 6月2週</text>
+<path d="M44,131 L44,153 L76,153" fill="none" stroke="#CF8E6C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrP)"/>
+<rect x="78.0" y="138.0" width="438.0" height="30.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="90.0" y="158.0" font-size="14" fill="#4A3A4E" font-weight="normal" text-anchor="start" data-ref="cg:7252">CG 7252</text>
+<text x="506.0" y="158.0" font-size="11.5" fill="#CF8E6C" font-weight="normal" text-anchor="end">寄り道 · 見たらロード</text>
+<circle cx="44" cy="198" r="9" fill="#FFFFFF" stroke="#D27A9E" stroke-width="3"/>
+<text x="64.0" y="203.0" font-size="15" fill="#D27A9E" font-weight="bold" text-anchor="start" data-ref="save:T15-86">セーブ T15-86</text>
+<text x="182.0" y="203.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="savewhen:T15-86">手順86の直前 · 7月2週</text>
+<path d="M44,207 L44,229 L76,229" fill="none" stroke="#8E78C2" stroke-width="2" marker-end="url(#arrL)"/>
+<rect x="78.0" y="214.0" width="438.0" height="30.0" rx="8" fill="#ECE5F8" stroke="#8E78C2" stroke-width="2"/>
+<text x="90.0" y="234.0" font-size="14" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="end:E38">E38 7月エンド①</text>
+<text x="506.0" y="234.0" font-size="11.5" fill="#8E78C2" font-weight="normal" text-anchor="end">途中エンド</text>
+<rect x="24.0" y="276.0" width="492.0" height="44.0" rx="12" fill="#FBE3EC" stroke="#D27A9E" stroke-width="2.5"/>
+<rect x="28.0" y="280.0" width="484.0" height="36.0" rx="9" fill="none" stroke="#D27A9E" stroke-width="0.8"/>
+<text x="40.0" y="304.0" font-size="15" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="mainend:E37:89">メインルート完走（全89手順）→ E37 エピローグ</text>
+<text x="504.0" y="304.0" font-size="11.5" fill="#D27A9E" font-weight="bold" text-anchor="end">ルートの最後</text>
+<rect x="24.0" y="330.0" width="16.0" height="16.0" rx="4" fill="#ECE5F8" stroke="#8E78C2" stroke-width="1.5"/>
+<text x="46.0" y="343.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start">7月エンド（途中エンド）</text>
+<rect x="214.8" y="330.0" width="16.0" height="16.0" rx="4" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="236.8" y="343.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start">CG寄り道（見たらロードして戻る）</text>
+<rect x="24.0" y="352.0" width="16.0" height="16.0" rx="4" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="46.0" y="365.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start">エピローグ（ルートの最後）</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 800" width="540" height="800" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo','Noto Sans CJK JP','Noto Sans JP',sans-serif">
+<title>ゲーム全体の流れ</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D27A9E"/></marker><marker id="arrL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8E78C2"/></marker><marker id="arrM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5E9F87"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#CF8E6C"/></marker></defs>
+<rect x="0.0" y="0.0" width="540.0" height="800.0" rx="16" fill="#FFF9FC"/>
+<text x="270.0" y="38.0" font-size="19" fill="#4A3A4E" font-weight="bold" text-anchor="middle">ゲーム全体の流れ（本文：女の子モード）</text>
+<rect x="40.0" y="64.0" width="460.0" height="58.0" rx="14" fill="#ECE5F8" stroke="#8E78C2" stroke-width="1.5"/>
+<text x="270.0" y="89.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="middle">開始：主人公を選ぶ（渚砂／光莉／絆奈）</text>
+<text x="270.0" y="110.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="middle">確認画面の←/→でモードを選択（本文は女の子モード）</text>
+<line x1="270.0" y1="122.0" x2="270.0" y2="144.0" stroke="#D27A9E" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40.0" y="146.0" width="460.0" height="58.0" rx="14" fill="#FFFFFF" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="270.0" y="171.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="middle">日常パート（最初の分岐は4月2週）</text>
+<text x="270.0" y="192.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="middle">選択肢 · 天使と悪魔 · マップ · チャンス？</text>
+<line x1="270.0" y1="204.0" x2="270.0" y2="226.0" stroke="#D27A9E" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40.0" y="228.0" width="460.0" height="58.0" rx="14" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="270.0" y="253.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="middle" data-ref="checkpoint:1">判定① 5月4週（体育祭）</text>
+<text x="270.0" y="274.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="middle">体育祭のパートナー判定</text>
+<line x1="270.0" y1="286.0" x2="270.0" y2="308.0" stroke="#D27A9E" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40.0" y="310.0" width="460.0" height="58.0" rx="14" fill="#FFFFFF" stroke="#DCC8D8" stroke-width="1.5"/>
+<text x="270.0" y="335.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="middle">日常パートの続き</text>
+<text x="270.0" y="356.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="middle">各ルートの操作表のとおり</text>
+<line x1="270.0" y1="368.0" x2="270.0" y2="390.0" stroke="#D27A9E" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40.0" y="392.0" width="460.0" height="58.0" rx="14" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="270.0" y="417.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="middle" data-ref="checkpoint:2">判定② 6月4週（プリンセスセミナー）</text>
+<text x="270.0" y="438.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="middle">プリンセスセミナーのパートナー判定</text>
+<line x1="270.0" y1="450.0" x2="270.0" y2="472.0" stroke="#D27A9E" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40.0" y="474.0" width="460.0" height="58.0" rx="14" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="270.0" y="499.0" font-size="16" fill="#4A3A4E" font-weight="bold" text-anchor="middle" data-ref="checkpoint:3">判定③ 6月4週（プリンセスセミナー）の終わり</text>
+<text x="270.0" y="520.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="middle">7月のルート判定</text>
+<line x1="270.0" y1="532.0" x2="186.7" y2="562.0" stroke="#D27A9E" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="270.0" y1="532.0" x2="436.7" y2="562.0" stroke="#D27A9E" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="24.0" y="566.0" width="325.3" height="52.0" rx="12" fill="#ECE5F8" stroke="#8E78C2" stroke-width="1.5"/>
+<text x="186.7" y="588.0" font-size="15" fill="#4A3A4E" font-weight="bold" text-anchor="middle">条件を満たした相手がいる</text>
+<text x="186.7" y="607.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="middle">7月はその相手の個別ルート</text>
+<rect x="357.3" y="566.0" width="158.7" height="52.0" rx="12" fill="#FFFFFF" stroke="#5E9F87" stroke-width="1.5"/>
+<text x="436.7" y="588.0" font-size="15" fill="#4A3A4E" font-weight="bold" text-anchor="middle">誰も満たさない</text>
+<text x="436.7" y="607.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="middle">個別ルートに入らない</text>
+<line x1="103.3" y1="618.0" x2="103.3" y2="640.0" stroke="#8E78C2" stroke-width="2" marker-end="url(#arrL)"/>
+<line x1="270.0" y1="618.0" x2="270.0" y2="640.0" stroke="#D27A9E" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="436.7" y1="618.0" x2="436.7" y2="640.0" stroke="#5E9F87" stroke-width="2" marker-end="url(#arrM)"/>
+<text x="95.3" y="639.0" font-size="11.5" fill="#8E78C2" font-weight="bold" text-anchor="end">途中で終了</text>
+<text x="262.0" y="639.0" font-size="11.5" fill="#D27A9E" font-weight="bold" text-anchor="end">最後まで</text>
+<rect x="24.0" y="652.0" width="158.7" height="96.0" rx="12" fill="#ECE5F8" stroke="#8E78C2" stroke-width="2.5"/>
+<rect x="28.0" y="656.0" width="150.7" height="88.0" rx="9" fill="none" stroke="#8E78C2" stroke-width="0.8"/>
+<rect x="107.7" y="643.0" width="67.0" height="18.0" rx="9" fill="#FFFFFF" stroke="#8E78C2" stroke-width="1.2"/>
+<text x="141.2" y="656.0" font-size="11" fill="#8E78C2" font-weight="bold" text-anchor="middle">途中エンド</text>
+<text x="103.3" y="680.0" font-size="15" fill="#4A3A4E" font-weight="bold" text-anchor="middle">7月エンド</text>
+<text x="103.3" y="700.0" font-size="12.5" fill="#4A3A4E" font-weight="normal" text-anchor="middle" data-ref="count:july:35">全35種</text>
+<text x="103.3" y="717.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="middle">7月の途中で終了</text>
+<rect x="190.7" y="652.0" width="158.7" height="96.0" rx="12" fill="#FBE3EC" stroke="#D27A9E" stroke-width="2.5"/>
+<rect x="194.7" y="656.0" width="150.7" height="88.0" rx="9" fill="none" stroke="#D27A9E" stroke-width="0.8"/>
+<rect x="263.3" y="643.0" width="78.0" height="18.0" rx="9" fill="#FFFFFF" stroke="#D27A9E" stroke-width="1.2"/>
+<text x="302.3" y="656.0" font-size="11" fill="#D27A9E" font-weight="bold" text-anchor="middle">ルートの最後</text>
+<text x="270.0" y="680.0" font-size="15" fill="#4A3A4E" font-weight="bold" text-anchor="middle">エピローグ</text>
+<text x="270.0" y="700.0" font-size="12.5" fill="#4A3A4E" font-weight="normal" text-anchor="middle" data-ref="count:epilogue:27">全27種</text>
+<text x="270.0" y="717.0" font-size="12.5" fill="#86768A" font-weight="normal" text-anchor="middle">組み合わせごとに1種</text>
+<rect x="357.3" y="652.0" width="158.7" height="96.0" rx="12" fill="#E1F2EB" stroke="#5E9F87" stroke-width="2.5"/>
+<rect x="361.3" y="656.0" width="150.7" height="88.0" rx="9" fill="none" stroke="#5E9F87" stroke-width="0.8"/>
+<rect x="441.0" y="643.0" width="67.0" height="18.0" rx="9" fill="#FFFFFF" stroke="#5E9F87" stroke-width="1.2"/>
+<text x="474.5" y="656.0" font-size="11" fill="#5E9F87" font-weight="bold" text-anchor="middle">途中エンド</text>
+<text x="436.7" y="680.0" font-size="15" fill="#4A3A4E" font-weight="bold" text-anchor="middle">各3種</text>
+<text data-ref="count:normal:3" x="436.7" y="700.0" font-size="11.5" fill="#4A3A4E" font-weight="normal" text-anchor="middle">女の子：ノーマルエンド</text>
+<text data-ref="count:brother:3" x="436.7" y="717.0" font-size="11.5" fill="#4A3A4E" font-weight="normal" text-anchor="middle">男の子：お兄ちゃんエンド</text>
+<text x="264.0" y="778.0" font-size="14" fill="#4A3A4E" font-weight="bold" text-anchor="end" data-ref="count:total:68">ゲーム全体で68種</text>
+<text x="276.0" y="778.0" font-size="14" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="count:girl:65">1つのモードで各65種</text>
+</svg>

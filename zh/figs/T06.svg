@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 650" width="540" height="650" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',sans-serif">
+<title>T06 路线分叉</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D27A9E"/></marker><marker id="arrL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8E78C2"/></marker><marker id="arrM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5E9F87"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#CF8E6C"/></marker></defs>
+<rect x="0.0" y="0.0" width="540.0" height="650.0" rx="16" fill="#FFF9FC"/>
+<text x="24.0" y="38.0" font-size="19" fill="#4A3A4E" font-weight="bold" text-anchor="start">T06 渚砂 × 夜夜</text>
+<text x="516.0" y="38.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="end">女孩模式</text>
+<rect x="24.0" y="60.0" width="149.2" height="34.0" rx="17" fill="#ECE5F8" stroke="#8E78C2" stroke-width="1.5"/>
+<text x="98.6" y="82.0" font-size="14" fill="#4A3A4E" font-weight="normal" text-anchor="middle">开始（第 1 步）</text>
+<line x1="44.0" y1="94.0" x2="44.0" y2="526.0" stroke="#D27A9E" stroke-width="4"/>
+<path d="M36,524 L52,524 L44,538 z" fill="#D27A9E"/>
+<circle cx="44" cy="122" r="9" fill="#FFFFFF" stroke="#D27A9E" stroke-width="3"/>
+<text x="64.0" y="127.0" font-size="15" fill="#D27A9E" font-weight="bold" text-anchor="start" data-ref="save:T06-18">存档点 T06-18</text>
+<text x="182.0" y="127.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="savewhen:T06-18">第 18 步前 · 4月第3周（休日）</text>
+<path d="M44,131 L44,153 L76,153" fill="none" stroke="#CF8E6C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrP)"/>
+<rect x="78.0" y="138.0" width="438.0" height="30.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="90.0" y="158.0" font-size="14" fill="#4A3A4E" font-weight="normal" text-anchor="start" data-ref="cg:7359/7360">CG 7359／7360</text>
+<text x="506.0" y="158.0" font-size="11.5" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕道 · 看完读档</text>
+<circle cx="44" cy="198" r="9" fill="#FFFFFF" stroke="#D27A9E" stroke-width="3"/>
+<text x="64.0" y="203.0" font-size="15" fill="#D27A9E" font-weight="bold" text-anchor="start" data-ref="save:T06-26">存档点 T06-26</text>
+<text x="182.0" y="203.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="savewhen:T06-26">第 26 步前 · 4月第4周（休日）</text>
+<path d="M44,207 L44,229 L76,229" fill="none" stroke="#CF8E6C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrP)"/>
+<rect x="78.0" y="214.0" width="438.0" height="30.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="90.0" y="234.0" font-size="14" fill="#4A3A4E" font-weight="normal" text-anchor="start" data-ref="cg:7000/7001/7002">CG 7000／7001／7002</text>
+<text x="506.0" y="234.0" font-size="11.5" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕道 · 看完读档</text>
+<path d="M44,207 L44,265 L76,265" fill="none" stroke="#CF8E6C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrP)"/>
+<rect x="78.0" y="250.0" width="438.0" height="30.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="90.0" y="270.0" font-size="14" fill="#4A3A4E" font-weight="normal" text-anchor="start" data-ref="cg:7050">CG 7050</text>
+<text x="506.0" y="270.0" font-size="11.5" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕道 · 看完读档</text>
+<circle cx="44" cy="310" r="9" fill="#FFFFFF" stroke="#D27A9E" stroke-width="3"/>
+<text x="64.0" y="315.0" font-size="15" fill="#D27A9E" font-weight="bold" text-anchor="start" data-ref="save:T06-43">存档点 T06-43</text>
+<text x="182.0" y="315.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="savewhen:T06-43">第 43 步前 · 5月第2周（休日）</text>
+<path d="M44,319 L44,341 L76,341" fill="none" stroke="#CF8E6C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrP)"/>
+<rect x="78.0" y="326.0" width="438.0" height="30.0" rx="8" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="90.0" y="346.0" font-size="14" fill="#4A3A4E" font-weight="normal" text-anchor="start" data-ref="cg:7003">CG 7003</text>
+<text x="506.0" y="346.0" font-size="11.5" fill="#CF8E6C" font-weight="normal" text-anchor="end">绕道 · 看完读档</text>
+<circle cx="44" cy="386" r="9" fill="#FFFFFF" stroke="#D27A9E" stroke-width="3"/>
+<text x="64.0" y="391.0" font-size="15" fill="#D27A9E" font-weight="bold" text-anchor="start" data-ref="save:T06-66">存档点 T06-66</text>
+<text x="182.0" y="391.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="savewhen:T06-66">第 66 步前 · 6月第2周（休日）</text>
+<path d="M44,395 L44,417 L76,417" fill="none" stroke="#8E78C2" stroke-width="2" marker-end="url(#arrL)"/>
+<rect x="78.0" y="402.0" width="438.0" height="30.0" rx="8" fill="#ECE5F8" stroke="#8E78C2" stroke-width="2"/>
+<text x="90.0" y="422.0" font-size="14" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="end:E12">E12 7月结局①</text>
+<text x="506.0" y="422.0" font-size="11.5" fill="#8E78C2" font-weight="normal" text-anchor="end">中途结局</text>
+<circle cx="44" cy="462" r="9" fill="#FFFFFF" stroke="#D27A9E" stroke-width="3"/>
+<text x="64.0" y="467.0" font-size="15" fill="#D27A9E" font-weight="bold" text-anchor="start" data-ref="save:T06-82">存档点 T06-82</text>
+<text x="182.0" y="467.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start" data-ref="savewhen:T06-82">第 82 步前 · 7月第2周</text>
+<path d="M44,471 L44,493 L76,493" fill="none" stroke="#8E78C2" stroke-width="2" marker-end="url(#arrL)"/>
+<rect x="78.0" y="478.0" width="438.0" height="30.0" rx="8" fill="#ECE5F8" stroke="#8E78C2" stroke-width="2"/>
+<text x="90.0" y="498.0" font-size="14" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="end:E13">E13 7月结局②</text>
+<text x="506.0" y="498.0" font-size="11.5" fill="#8E78C2" font-weight="normal" text-anchor="end">中途结局</text>
+<rect x="24.0" y="540.0" width="492.0" height="44.0" rx="12" fill="#FBE3EC" stroke="#D27A9E" stroke-width="2.5"/>
+<rect x="28.0" y="544.0" width="484.0" height="36.0" rx="9" fill="none" stroke="#D27A9E" stroke-width="0.8"/>
+<text x="40.0" y="568.0" font-size="15" fill="#4A3A4E" font-weight="bold" text-anchor="start" data-ref="mainend:E11:85">主线走完（共 85 步）→ E11 尾声结局</text>
+<text x="504.0" y="568.0" font-size="11.5" fill="#D27A9E" font-weight="bold" text-anchor="end">路线终点</text>
+<rect x="24.0" y="594.0" width="16.0" height="16.0" rx="4" fill="#ECE5F8" stroke="#8E78C2" stroke-width="1.5"/>
+<text x="46.0" y="607.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start">7 月结局（中途结局）</text>
+<rect x="196.6" y="594.0" width="16.0" height="16.0" rx="4" fill="#FDEBE1" stroke="#CF8E6C" stroke-width="1.5"/>
+<text x="218.6" y="607.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start">CG 绕道（看完读档回主线）</text>
+<rect x="24.0" y="616.0" width="16.0" height="16.0" rx="4" fill="#FBE3EC" stroke="#D27A9E" stroke-width="1.5"/>
+<text x="46.0" y="629.0" font-size="13" fill="#86768A" font-weight="normal" text-anchor="start">尾声结局（主线终点）</text>
+</svg>
