@@ -22997,7 +22997,7 @@ td strong { color: #4a2d55; }
   });
   var CUR=document.documentElement.getAttribute('data-guide'), ALT=CUR==='zh'?'ja':'zh';
   function here(){ var as=document.querySelectorAll('main a[id]'), id='';
-    for(var i=0;i<as.length;i++){ if(as[i].getBoundingClientRect().top<=90) id=as[i].id; } return id==='top'?'':id; }
+    for(var i=0;i<as.length;i++){ if(as[i].getBoundingClientRect().top<=24) id=as[i].id; } return id==='top'?'':id; }
   [].forEach.call(document.querySelectorAll('.langsw a'), function(a){ a.addEventListener('click', function(e){
     var u=new URL(location.href), re=new RegExp('/'+CUR+'/([^/]*)$'), m=u.pathname.match(re);
     if(!m) return;
