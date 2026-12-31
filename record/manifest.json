@@ -1,0 +1,1543 @@
+{
+  "version": 2,
+  "updated": "2026-12-31",
+  "total_configs": 153,
+  "counts": {
+    "pair": 144,
+    "common": 3,
+    "special": 6
+  },
+  "pair_checkpoints": 671,
+  "configs": [
+    {
+      "id": "001",
+      "protag": "渚砂",
+      "category": "common",
+      "title": "渚砂 共通线（女孩模式 · 序章+4月1周）",
+      "config_path": "共通/渚砂-序章/video-01.json",
+      "config_sha256": "a61da50d8b1f919362dc028fec7faeee5916d52713975ed8e02d094287482f14",
+      "input_card_sha256": "50f7b37eaf4dd3fe7f7afefedda8e0072de7d73d1cfd12616caec74c33a2d06a",
+      "checkpoints": 1
+    },
+    {
+      "id": "002",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-静马 4月（video-01）",
+      "config_path": "渚砂-静马/video-01.json",
+      "config_sha256": "26606a23d6cab28919f346308bad95acd5155eec352cafce4b3a00ad3bec5c83",
+      "input_card_sha256": "e1457289f5aca2799cd1585f128fe9c0a285371d7697942b3663d3500a7b74cf",
+      "checkpoints": 5
+    },
+    {
+      "id": "003",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-静马 5月（video-02）",
+      "config_path": "渚砂-静马/video-02.json",
+      "config_sha256": "5faf655096db08e522c89523591d36dad44ae54c09db43bb4c8251cdedd02a96",
+      "input_card_sha256": "089b68015ab5ba9a32045e446ef413b37fc530fab1f2755359def5722617feb9",
+      "checkpoints": 7
+    },
+    {
+      "id": "004",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-静马 6月（video-03）",
+      "config_path": "渚砂-静马/video-03.json",
+      "config_sha256": "d6d9a87a5ba8c7084a91b0d86c5da0ad49951961196697cc91093e7495c3a563",
+      "input_card_sha256": "17b04d5a13319ac704a4b853eebe9149996023509bfc48490187bfdd064a2f28",
+      "checkpoints": 5
+    },
+    {
+      "id": "005",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-静马 7月（第1/4段 · video-04）",
+      "config_path": "渚砂-静马/video-04.json",
+      "config_sha256": "cb9970e946e4c286ae7e6d9d8e3dcca068cd9a2b766861e6b1de8b6ceb3810c3",
+      "input_card_sha256": "2d0ac3344e2a72f28f7cb57ae8b3af71ddd4d9f63ebaa21eb81ce87e41398342",
+      "checkpoints": 5
+    },
+    {
+      "id": "006",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-静马 7月（第2/4段 · video-05）",
+      "config_path": "渚砂-静马/video-05.json",
+      "config_sha256": "5baa7c560c70afbe573b637b96c1d5fd69ad768795b911bc37b6b4af4be3afc4",
+      "input_card_sha256": "36ba46a5a19b238245813d30dc22f1efa25fa4b2108e8c44f9df850147c3070f",
+      "checkpoints": 1
+    },
+    {
+      "id": "007",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-静马 7月（第3/4段 · video-06）",
+      "config_path": "渚砂-静马/video-06.json",
+      "config_sha256": "68fa14ffab7796cb5a44f29a94d96d37aeabc44f1239e331356b3212313f3150",
+      "input_card_sha256": "8418a9423fdc325ebbef104c8ebcbed05ec87d0f9085abf1d50ad7903cf50ef3",
+      "checkpoints": 1
+    },
+    {
+      "id": "008",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-静马 7月（第4/4段 · video-07）",
+      "config_path": "渚砂-静马/video-07.json",
+      "config_sha256": "02b1962e1a8254f07df0fde8fce22e945916a4070bd5765f41d8084e0259ebbe",
+      "input_card_sha256": "a4af2c1fa4173574884bf3d7abc150304262451bcd67123121da2d9f423f72c9",
+      "checkpoints": 1
+    },
+    {
+      "id": "009",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-千代 4月（video-01）",
+      "config_path": "渚砂-千代/video-01.json",
+      "config_sha256": "ef29246d6082c46334183fad35b6952d2ba006a120c16744b0c8a9c7a1bb020a",
+      "input_card_sha256": "e1457289f5aca2799cd1585f128fe9c0a285371d7697942b3663d3500a7b74cf",
+      "checkpoints": 7
+    },
+    {
+      "id": "010",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-千代 5月（video-02）",
+      "config_path": "渚砂-千代/video-02.json",
+      "config_sha256": "ebd8a521d2168730db074b56741f75e329cdb341cfe46d666b505acbc88ed80d",
+      "input_card_sha256": "ac2afe3ff6db0c8cd0ba876869938b26be1be18d88792d3521a80221830832c4",
+      "checkpoints": 8
+    },
+    {
+      "id": "011",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-千代 6月（video-03）",
+      "config_path": "渚砂-千代/video-03.json",
+      "config_sha256": "0661fde6953c670d605f389d9e494df2dda9adc6d49642239fc5aa4b4a47c2b9",
+      "input_card_sha256": "7acb5659bc0031b1e4d43eb48bca5ec01d9495d7d9e169cd11c849c27730f52e",
+      "checkpoints": 6
+    },
+    {
+      "id": "012",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-千代 7月（第1/3段 · video-04）",
+      "config_path": "渚砂-千代/video-04.json",
+      "config_sha256": "e9a6cc40ba075242c8d8fa59efa5ca137249de32d51652b8746fbdc4619e25f1",
+      "input_card_sha256": "dbdf939d479c7bbc05adb374681a6d57c7565bf547dc8ee70e8a6870f94a2c85",
+      "checkpoints": 2
+    },
+    {
+      "id": "013",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-千代 7月（第2/3段 · video-05）",
+      "config_path": "渚砂-千代/video-05.json",
+      "config_sha256": "abdadd1432989f40972a171cda4f6c896641ba6396513c77299ea56b618b0eab",
+      "input_card_sha256": "1dc1347dd8e1eda0fe89cd46863dbfbc79a8f27ef5157dd035dbdbbafefb5b36",
+      "checkpoints": 2
+    },
+    {
+      "id": "014",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-千代 7月（第3/3段 · video-06）",
+      "config_path": "渚砂-千代/video-06.json",
+      "config_sha256": "d9cceeebcc185f31408ea00200af1e00cfec0b8efce12567fc5ac727454eb0a1",
+      "input_card_sha256": "36b36c6a5fd6bcc6107d0a5767b2c04bfa4a97454546ea903925c757f0f55e42",
+      "checkpoints": 1
+    },
+    {
+      "id": "015",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-玉青 4月（video-01）",
+      "config_path": "渚砂-玉青/video-01.json",
+      "config_sha256": "8352b6cc5b77705d2504e7732c3af7e384bc2ca7ead56d6f1d68d0d4c9eb3a1e",
+      "input_card_sha256": "e1457289f5aca2799cd1585f128fe9c0a285371d7697942b3663d3500a7b74cf",
+      "checkpoints": 7
+    },
+    {
+      "id": "016",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-玉青 5月（video-02）",
+      "config_path": "渚砂-玉青/video-02.json",
+      "config_sha256": "b0756266fab806f4e9516ce9582f6cf7a765a03033b403e40e00ce8ade4d3ab0",
+      "input_card_sha256": "d247cc453790c4a47086b8f750260f4c195f2eed89fc7c32c0692ea03bccded5",
+      "checkpoints": 8
+    },
+    {
+      "id": "017",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-玉青 6月（video-03）",
+      "config_path": "渚砂-玉青/video-03.json",
+      "config_sha256": "b7ba3b3ed14807adf3eebed082d24d7ca2ce91c43852ed75e8158c65cc072281",
+      "input_card_sha256": "4ab76a1725183e56b4d02745689d0fc2c941a4e33585f6261ee720b51961e39e",
+      "checkpoints": 5
+    },
+    {
+      "id": "018",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-玉青 7月（video-04）",
+      "config_path": "渚砂-玉青/video-04.json",
+      "config_sha256": "32dff8f087102b0a93ffeaf3a24eb7e0d611962b4f38ea547355bf40011718f4",
+      "input_card_sha256": "2d3403ca7529173bb5c3715178e8720504328270805f102c741a29d0f53a8d43",
+      "checkpoints": 6
+    },
+    {
+      "id": "019",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-天音 4月（video-01）",
+      "config_path": "渚砂-天音/video-01.json",
+      "config_sha256": "5fef79b8de24932b655ffb89ca3d906a11a927853334cb00639bcbf926852113",
+      "input_card_sha256": "e1457289f5aca2799cd1585f128fe9c0a285371d7697942b3663d3500a7b74cf",
+      "checkpoints": 5
+    },
+    {
+      "id": "020",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-天音 5月（video-02）",
+      "config_path": "渚砂-天音/video-02.json",
+      "config_sha256": "95bc3797d58200a4e7d0d2a6712e11fd7200b790581c1339aa50696d8bd67737",
+      "input_card_sha256": "aac4b2f1596939372f34ade9526fa464d295682d64028372fbb374f401638505",
+      "checkpoints": 8
+    },
+    {
+      "id": "021",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-天音 6月（video-03）",
+      "config_path": "渚砂-天音/video-03.json",
+      "config_sha256": "7562e4501ddbe642d4102b8fd615b6ac419d92891279325eb581d39bd2449be1",
+      "input_card_sha256": "0b275360851a728f9e537dbe4dca880f84970657723976ce15d19a496c7bc65b",
+      "checkpoints": 7
+    },
+    {
+      "id": "022",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-天音 7月（video-04）",
+      "config_path": "渚砂-天音/video-04.json",
+      "config_sha256": "162c08fe51539147ade197609a12bd4f48f353b286f39201a3449aa62e02ad57",
+      "input_card_sha256": "9f1070299c2f51bc31351a7357b9a7519fd8f659c87e0ce61f9910393f093f9d",
+      "checkpoints": 5
+    },
+    {
+      "id": "023",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-蕾 4月（video-01）",
+      "config_path": "渚砂-蕾/video-01.json",
+      "config_sha256": "f68ab8f83022b9ba821ae63e3323fc801c8fd161848a33ac40390d0e28038f90",
+      "input_card_sha256": "e1457289f5aca2799cd1585f128fe9c0a285371d7697942b3663d3500a7b74cf",
+      "checkpoints": 3
+    },
+    {
+      "id": "024",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-蕾 5月（video-02）",
+      "config_path": "渚砂-蕾/video-02.json",
+      "config_sha256": "ea03fc9dbdd325f0069fc708e29b588a7dfb69fb784db73b67502955c6c96548",
+      "input_card_sha256": "dc889c41b3e15dad1057b942bec56ff2568e8d01aa56862dff7597dfa8abdde4",
+      "checkpoints": 7
+    },
+    {
+      "id": "025",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-蕾 6月（video-03）",
+      "config_path": "渚砂-蕾/video-03.json",
+      "config_sha256": "2f29f6b7df178f67895c57504044a2277784168bceb07e15b66909a3b24c025e",
+      "input_card_sha256": "41462362886a0395d61c8fa4f1cbf43991c16e44e9519a0489984d5f6c90aa96",
+      "checkpoints": 6
+    },
+    {
+      "id": "026",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-蕾 7月（video-04）",
+      "config_path": "渚砂-蕾/video-04.json",
+      "config_sha256": "a64e6eb7a2d019714b5e48fb20ca2e537754632772dc00e1e6ab5769f88baec9",
+      "input_card_sha256": "8ce6db5520009acd47cd636d08562aaa1712f6fbee89d4b1d09f87c18ffbb88c",
+      "checkpoints": 2
+    },
+    {
+      "id": "027",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-夜夜 4月（video-01）",
+      "config_path": "渚砂-夜夜/video-01.json",
+      "config_sha256": "c68209067fa439f514d1add2832203a93266a5f38ec379b179ba5d7685314cd1",
+      "input_card_sha256": "e1457289f5aca2799cd1585f128fe9c0a285371d7697942b3663d3500a7b74cf",
+      "checkpoints": 11
+    },
+    {
+      "id": "028",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-夜夜 5月（video-02）",
+      "config_path": "渚砂-夜夜/video-02.json",
+      "config_sha256": "e198de8176f6ac22a1494cb53ce3fe4e7a83349233be3606e26d34a327b8897c",
+      "input_card_sha256": "ae1b01e97ce667a26f936c065a33e2b506cdbd114378d5d46b577971c8e6abd8",
+      "checkpoints": 7
+    },
+    {
+      "id": "029",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-夜夜 6月（第1/2段 · video-03）",
+      "config_path": "渚砂-夜夜/video-03.json",
+      "config_sha256": "8d7a33aa267d763be53e2924950b1ffe6a0beae3c0dcf84225a9254d046d75fe",
+      "input_card_sha256": "a8af5db694cd67469f584333a1c8ea4afb966f6db907d965929b4b92977f70ed",
+      "checkpoints": 5
+    },
+    {
+      "id": "030",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-夜夜 6月（第2/2段 · video-04）",
+      "config_path": "渚砂-夜夜/video-04.json",
+      "config_sha256": "e9c7c2388ecf5d39c13f15ebf858c5bddeb59a0488f35cf08425838bfc6f776c",
+      "input_card_sha256": "32e5c92b6eb8c2b0516f703534df5b49e3f18fc49ff8f318e6740c4b860170a2",
+      "checkpoints": 3
+    },
+    {
+      "id": "031",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-夜夜 7月（第1/2段 · video-05）",
+      "config_path": "渚砂-夜夜/video-05.json",
+      "config_sha256": "3f778fb16cbe7733952a7011087db315f7e88ac4c6d19d21bd1dc8114b354ac9",
+      "input_card_sha256": "842da62d69f31076918599297e27c907e51d9f00adfe82ddbcae1239c8d472eb",
+      "checkpoints": 2
+    },
+    {
+      "id": "032",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-夜夜 7月（第2/2段 · video-06）",
+      "config_path": "渚砂-夜夜/video-06.json",
+      "config_sha256": "2ae54710654cc88f79c5fa6b93be36392288076eca655c594134c7998e69ec20",
+      "input_card_sha256": "40272ca986be2ef5837bfdba032c406caf45832e56e12138768099f98f53a9ff",
+      "checkpoints": 1
+    },
+    {
+      "id": "033",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-千华留 4月（video-01）",
+      "config_path": "渚砂-千华留/video-01.json",
+      "config_sha256": "0f5c6bd35793176f68203c7cf990803ccd1965ae04036ccce38782aeedda7516",
+      "input_card_sha256": "e1457289f5aca2799cd1585f128fe9c0a285371d7697942b3663d3500a7b74cf",
+      "checkpoints": 5
+    },
+    {
+      "id": "034",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-千华留 5月（video-02）",
+      "config_path": "渚砂-千华留/video-02.json",
+      "config_sha256": "1e6798be1fb75fad2f971750434d773a25608041596db1b45238f7ea426b2e38",
+      "input_card_sha256": "8bb0c17eb952b07df723db6f89df0e784ebb64f450359911707fcfc3e32244d2",
+      "checkpoints": 6
+    },
+    {
+      "id": "035",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-千华留 6月（video-03）",
+      "config_path": "渚砂-千华留/video-03.json",
+      "config_sha256": "9be5e7b9e2c091c4bd62aec0455a92330d2e260a1b957cae954b6e10cbb3e9f4",
+      "input_card_sha256": "cdb9478448674d31f8aeb5cf3b9336df76ff2ddb8e83bd939d2700bc6d52287a",
+      "checkpoints": 8
+    },
+    {
+      "id": "036",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-千华留 7月（第1/2段 · video-04）",
+      "config_path": "渚砂-千华留/video-04.json",
+      "config_sha256": "0d93cbdfaf67302a867176be0e3a139cc6d8553a0d25cbd51c24632f28b54e43",
+      "input_card_sha256": "3b8457dfe8f6753b8158c436f06f4b380080e32df850805b5e9fa5938f3d9ba8",
+      "checkpoints": 4
+    },
+    {
+      "id": "037",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-千华留 7月（第2/2段 · video-05）",
+      "config_path": "渚砂-千华留/video-05.json",
+      "config_sha256": "aa9185114196c928c4188a4e8eee16b39d07fe7b2181a50d21a564b9bda2f9a9",
+      "input_card_sha256": "ff239df7b75bab67eacb1571cf2deb4236b32c0136c46dad156503d04071cdcb",
+      "checkpoints": 1
+    },
+    {
+      "id": "038",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-柠檬 4月（video-01）",
+      "config_path": "渚砂-柠檬/video-01.json",
+      "config_sha256": "f02c7b2eda6efc964347486bc2ef41c03283ea475b47dc38a0686cc36bc23416",
+      "input_card_sha256": "e1457289f5aca2799cd1585f128fe9c0a285371d7697942b3663d3500a7b74cf",
+      "checkpoints": 5
+    },
+    {
+      "id": "039",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-柠檬 5月（video-02）",
+      "config_path": "渚砂-柠檬/video-02.json",
+      "config_sha256": "fef0afd6a4a44dcef05ff679ef354c5b0d11922ccd98c957b07a2707f3ae6de3",
+      "input_card_sha256": "e037777b58d289833703549c83370ab5f6bae81956da660f09ed71377da99be2",
+      "checkpoints": 7
+    },
+    {
+      "id": "040",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-柠檬 6月（video-03）",
+      "config_path": "渚砂-柠檬/video-03.json",
+      "config_sha256": "765c1b06a123034516f6243b6e6934bdb3bc0c0e13aaaa7ced19e66266131eec",
+      "input_card_sha256": "d48348b726a3c2a11c4e36b522a8f9e4d18c41cf5130c6ed4a5520041283a8f5",
+      "checkpoints": 6
+    },
+    {
+      "id": "041",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-柠檬 7月（第1/3段 · video-04）",
+      "config_path": "渚砂-柠檬/video-04.json",
+      "config_sha256": "b1015d922262ee4290efc32acd63a1658dbab6fbf7d72e56830a6c7a5a6f089c",
+      "input_card_sha256": "43fa13e8ec2dc600b1ac96e376adadd7c2a1b163436600c929fdb9ecf0fa8b73",
+      "checkpoints": 1
+    },
+    {
+      "id": "042",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-柠檬 7月（第2/3段 · video-05）",
+      "config_path": "渚砂-柠檬/video-05.json",
+      "config_sha256": "d77c7e8b416ba1f9ca67ca3d779fe8f14e6ee43c7a001db3d6e8390ad9038c57",
+      "input_card_sha256": "8076e18ee66e606adfcc9e380e16f795c6948b7b43fe7f46c28b2a60706c228c",
+      "checkpoints": 3
+    },
+    {
+      "id": "043",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-柠檬 7月（第3/3段 · video-06）",
+      "config_path": "渚砂-柠檬/video-06.json",
+      "config_sha256": "99f938a03e5e8598529475b0a1992c5a01aec7d932410e89fa1d666806954c22",
+      "input_card_sha256": "11b245881c64f1620e3326f21511996cc018e2bc4f93b8d0cc18f49f425a0282",
+      "checkpoints": 2
+    },
+    {
+      "id": "044",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-笼女 4月（video-01）",
+      "config_path": "渚砂-笼女/video-01.json",
+      "config_sha256": "b3343c12308ef136e25b8422b945919f64d5f09d10605c5f8823e55ab8d9eac5",
+      "input_card_sha256": "e1457289f5aca2799cd1585f128fe9c0a285371d7697942b3663d3500a7b74cf",
+      "checkpoints": 6
+    },
+    {
+      "id": "045",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-笼女 5月（video-02）",
+      "config_path": "渚砂-笼女/video-02.json",
+      "config_sha256": "707d0b2d151e82cd3b73ccef5c7bc3312e2b7f8e82651312a8120af6612d6d79",
+      "input_card_sha256": "02681d532bc0ac614ea438145bb77d2602101014f8b0840f0bb50dc25bf97346",
+      "checkpoints": 6
+    },
+    {
+      "id": "046",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-笼女 6月（video-03）",
+      "config_path": "渚砂-笼女/video-03.json",
+      "config_sha256": "d1d7686e09aa7d348492ec2497444aa0d11d105475040d64df1b867a116307fe",
+      "input_card_sha256": "67b08d37510ff88e05df458e4bd6cbe4d94b82bdefef89bfbe7da832952cf37d",
+      "checkpoints": 8
+    },
+    {
+      "id": "047",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-笼女 7月（第1/2段 · video-04）",
+      "config_path": "渚砂-笼女/video-04.json",
+      "config_sha256": "92c58c8a7f8d253ff648f7984bf5dbe169dd655d45a9c6420fdb4e675c0fb98d",
+      "input_card_sha256": "a0120928ac67ba5f9e8b1dd18962570cec7ce7e0a0f9cba53e764887184e66e3",
+      "checkpoints": 4
+    },
+    {
+      "id": "048",
+      "protag": "渚砂",
+      "category": "pair",
+      "title": "渚砂-笼女 7月（第2/2段 · video-05）",
+      "config_path": "渚砂-笼女/video-05.json",
+      "config_sha256": "87868bf8a6877ecbdbc1388537a9b5800f4a0a73896fd2b8908fc1b76927cb60",
+      "input_card_sha256": "59b704caa66f19e839c466df974c5a76173ed49eb0a639bac6d87e42193c15bd",
+      "checkpoints": 1
+    },
+    {
+      "id": "049",
+      "protag": "渚砂",
+      "category": "normal_ending",
+      "title": "渚砂 7月 普通结局（女孩模式）",
+      "config_path": "特殊结局/渚砂-普通结局/video-01.json",
+      "config_sha256": "528cf6f3d84feeed5d6e2dc2c5a4809eea272c5aa38281a0a7ad29a8a0e02cd9",
+      "input_card_sha256": "4e2b366af94467114937465fabd57b3e1f1ab781ba4e36db9cdd7ad27e8763b0",
+      "checkpoints": 1
+    },
+    {
+      "id": "050",
+      "protag": "渚砂",
+      "category": "brother_ending",
+      "title": "渚砂 7月 哥哥结局（男孩模式）",
+      "config_path": "特殊结局/渚砂-哥哥结局/video-01.json",
+      "config_sha256": "0483891904ce4bf081ed5bf14d7c0cde8ca6c242b2e8e685be409aceacc8cfaf",
+      "input_card_sha256": "577992b28014fe1bbd73a330949c1f98898f7715645507dca4733ba1b3f31864",
+      "checkpoints": 1
+    },
+    {
+      "id": "051",
+      "protag": "光莉",
+      "category": "common",
+      "title": "光莉 共通线（女孩模式 · 序章+4月1周）",
+      "config_path": "共通/光莉-序章/video-01.json",
+      "config_sha256": "9d1749c5045529652c08b81540eafdd30bd60f40dcba77f335e77f6cbffec3d7",
+      "input_card_sha256": "e085bd9b22d4cdc712361d86818dbcd6edb49d008cc594bf3cb8d9c97cb4e23a",
+      "checkpoints": 1
+    },
+    {
+      "id": "052",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-静马 4月（video-01）",
+      "config_path": "光莉-静马/video-01.json",
+      "config_sha256": "0611dbae68c7b0bec8df66c0dc834ebc8dc9bf3dfb9deeee374a7e30409bc081",
+      "input_card_sha256": "b134e78904500b48520dc0186e2a6d127fc2fecb67a2a236f22c5c18a8ebeb99",
+      "checkpoints": 5
+    },
+    {
+      "id": "053",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-静马 5月（video-02）",
+      "config_path": "光莉-静马/video-02.json",
+      "config_sha256": "44c5041e8fbdcb1389d1e81ebf0e8cfacc8de5ba66627c23a74586c5d0f8ce72",
+      "input_card_sha256": "649cb778d0b6a29c76a6b257ac65037e0a9d2540baad04246d9e437d60a1376e",
+      "checkpoints": 7
+    },
+    {
+      "id": "054",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-静马 6月（video-03）",
+      "config_path": "光莉-静马/video-03.json",
+      "config_sha256": "708342d2009f6399f93cfb74cea02da60bb56ee5128f0636336f89e7c704934f",
+      "input_card_sha256": "45c9b06b85a6cb2c16d24ef105604fce9d5cab8d1c17a84c95892cdfe23b17a1",
+      "checkpoints": 7
+    },
+    {
+      "id": "055",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-静马 7月（第1/3段 · video-04）",
+      "config_path": "光莉-静马/video-04.json",
+      "config_sha256": "e7c6f4a2d6447d5cb9f998dd1ccf0374b25c8c3102249deac137049b21ec202b",
+      "input_card_sha256": "fc508945712a16d1f62ca92def91b922e0b0be2088c3e2ed1661c2806680f864",
+      "checkpoints": 4
+    },
+    {
+      "id": "056",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-静马 7月（第2/3段 · video-05）",
+      "config_path": "光莉-静马/video-05.json",
+      "config_sha256": "a6f32c4fb6273db98fb024d78a06eeb4ec43464b4040d186661781aad39e9d5f",
+      "input_card_sha256": "057bb4a76c198eba95797e874b8c9ef65f6036ccd5a30787b467d14107682cf9",
+      "checkpoints": 3
+    },
+    {
+      "id": "057",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-静马 7月（第3/3段 · video-06）",
+      "config_path": "光莉-静马/video-06.json",
+      "config_sha256": "236652ba0ccbb7bc7f8fbdc6522a1035ea1d25bc712015a16a277a0991e2b8fa",
+      "input_card_sha256": "fdc52f21f8871bc3bfc3953095e099fcb8f8a89fa23969844b88ebb4dad91e9d",
+      "checkpoints": 1
+    },
+    {
+      "id": "058",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-千代 4月（video-01）",
+      "config_path": "光莉-千代/video-01.json",
+      "config_sha256": "f05cf8ffbaf0c97dd2a57404eeb851775d0c89093d31e1e59e436bf21526ee07",
+      "input_card_sha256": "b134e78904500b48520dc0186e2a6d127fc2fecb67a2a236f22c5c18a8ebeb99",
+      "checkpoints": 7
+    },
+    {
+      "id": "059",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-千代 5月（video-02）",
+      "config_path": "光莉-千代/video-02.json",
+      "config_sha256": "cb51b34cbb2d81a151853e2dc15d81a99ccdca24902827355114ed766cc8c839",
+      "input_card_sha256": "aa43c38a5da6c017b913018812901924f786423d17bf508586880c27582e0ccd",
+      "checkpoints": 4
+    },
+    {
+      "id": "060",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-千代 6月（video-03）",
+      "config_path": "光莉-千代/video-03.json",
+      "config_sha256": "43ccba3081beb237d17f6d9a4dbafe3be64af6a8bd7f7a9f2e9ddc7cf9927e01",
+      "input_card_sha256": "d630307861fa610eac7e6f2b4a5eecd21961319bb98d209c3aa593fdbdb14a47",
+      "checkpoints": 8
+    },
+    {
+      "id": "061",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-千代 7月（第1/3段 · video-04）",
+      "config_path": "光莉-千代/video-04.json",
+      "config_sha256": "552725a1aec51a82cfcfef4d5d351ca0c4440f4163d836c8d507dfdf04d893af",
+      "input_card_sha256": "c5def0ea394ed4689c9443681a04d7d3023920b939070c7a0e86ef68b908a79e",
+      "checkpoints": 1
+    },
+    {
+      "id": "062",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-千代 7月（第2/3段 · video-05）",
+      "config_path": "光莉-千代/video-05.json",
+      "config_sha256": "4be07ecfda9b48061f9ea5d0faa9fe61ad8dddb2424db8de3b45215e674cba13",
+      "input_card_sha256": "bf5fdc585f401f1190aea2412acb29c13f6c9dd607988acaac4bf8bd2206e52d",
+      "checkpoints": 2
+    },
+    {
+      "id": "063",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-千代 7月（第3/3段 · video-06）",
+      "config_path": "光莉-千代/video-06.json",
+      "config_sha256": "f5601e09c820e45d0d7c7af0f80e7bfcd2b4820f8b9ec24efb67b38d0b8a2c3b",
+      "input_card_sha256": "380025e0cf840e4a57beff9a0e4ac91896a3d71461cde7d32ed5b0893ff19cdb",
+      "checkpoints": 1
+    },
+    {
+      "id": "064",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-玉青 4月（video-01）",
+      "config_path": "光莉-玉青/video-01.json",
+      "config_sha256": "45b5c2d0c24976ff1eac3ce80bed4a88361caca92bf40c889f6ffbb2da83b8c6",
+      "input_card_sha256": "b134e78904500b48520dc0186e2a6d127fc2fecb67a2a236f22c5c18a8ebeb99",
+      "checkpoints": 4
+    },
+    {
+      "id": "065",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-玉青 5月（video-02）",
+      "config_path": "光莉-玉青/video-02.json",
+      "config_sha256": "3a03e366364901d0755b45e2191b19820c5e5b921a7951e5f0f6cfd2d2e412e7",
+      "input_card_sha256": "a54595cf0fa9c9c490e0ff82dbadd8a3bfc6c53d470611d2b35025b7e248fa0e",
+      "checkpoints": 6
+    },
+    {
+      "id": "066",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-玉青 6月（video-03）",
+      "config_path": "光莉-玉青/video-03.json",
+      "config_sha256": "2f6d1e6957018e96d39c9a5375a498bd14d1d3566bfe4b7a20a085fda8aaef5a",
+      "input_card_sha256": "fffef49b72a609dc8d8ad4279731c27df2897314b84fe1842791a14cdd010e88",
+      "checkpoints": 7
+    },
+    {
+      "id": "067",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-玉青 7月（第1/3段 · video-04）",
+      "config_path": "光莉-玉青/video-04.json",
+      "config_sha256": "11bfa18895b36c7d770527d63b38ebeef8a7e7b242323661133a86bcd7c8946c",
+      "input_card_sha256": "911a02603f3d43b7f0d1c35c2839db34cd3b35c3d1ded466c8efdfd788e4c5fd",
+      "checkpoints": 3
+    },
+    {
+      "id": "068",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-玉青 7月（第2/3段 · video-05）",
+      "config_path": "光莉-玉青/video-05.json",
+      "config_sha256": "ab6a4d02e0360330393fd749e588778f66e3c83858a098084ee3e351ca00c3cf",
+      "input_card_sha256": "b0d43e96f57ee9eb49c4dd401ae6f7ab198d4a2d8c974ad313ee44c62276df6e",
+      "checkpoints": 1
+    },
+    {
+      "id": "069",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-玉青 7月（第3/3段 · video-06）",
+      "config_path": "光莉-玉青/video-06.json",
+      "config_sha256": "2d1db26005861341a1bdad9ded4f4dec1e40ca90e4a1c6a6080d1e9d59708109",
+      "input_card_sha256": "cf2e1787563357f630f1d1657b1103e8d0cb476cf7d7ed377bb3c9da332802e8",
+      "checkpoints": 1
+    },
+    {
+      "id": "070",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-天音 4月（video-01）",
+      "config_path": "光莉-天音/video-01.json",
+      "config_sha256": "ebfffb9fd672e7b8e64a26b0a03de4b9d05468ccb121549c835e7aa20d49278b",
+      "input_card_sha256": "b134e78904500b48520dc0186e2a6d127fc2fecb67a2a236f22c5c18a8ebeb99",
+      "checkpoints": 7
+    },
+    {
+      "id": "071",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-天音 5月（video-02）",
+      "config_path": "光莉-天音/video-02.json",
+      "config_sha256": "f472d79d41e336b1d079283c18220f8d615af4932f2239e86cb21224769ab683",
+      "input_card_sha256": "aa71b62c019020abe26f8e29f84c2957a53ab0e3cc2544b794530fb12eac11b1",
+      "checkpoints": 6
+    },
+    {
+      "id": "072",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-天音 6月（video-03）",
+      "config_path": "光莉-天音/video-03.json",
+      "config_sha256": "8904118efc9f86261a24b59850c6be8955484360ccf15bd116578bb7b7928063",
+      "input_card_sha256": "fe35389ff96edc881fb75a0dc852320d948a42bd577d86075f0bf246f6b80289",
+      "checkpoints": 8
+    },
+    {
+      "id": "073",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-天音 7月（第1/2段 · video-04）",
+      "config_path": "光莉-天音/video-04.json",
+      "config_sha256": "ed1edfe7b0b0a31047cb2842db5adae3ca12d23ed48bbdfd39f43f1dd009616a",
+      "input_card_sha256": "261c9a0f4f701f1094b25fd0ec450702991e902036d3be8642dbc8f597252a67",
+      "checkpoints": 3
+    },
+    {
+      "id": "074",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-天音 7月（第2/2段 · video-05）",
+      "config_path": "光莉-天音/video-05.json",
+      "config_sha256": "95b4684f8ea9db1a7fa397b27f6f0c6d7b1979593e1488de7c2503790ebf48a8",
+      "input_card_sha256": "4cab0be8e86ef51b1dd22b36b05d079af6e5e22af6f83bf30e7e15e98ccd88c3",
+      "checkpoints": 1
+    },
+    {
+      "id": "075",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-蕾 4月（video-01）",
+      "config_path": "光莉-蕾/video-01.json",
+      "config_sha256": "0b8d680d07893c21735255ef44a749d3639137c496c0e360e367f537709f291f",
+      "input_card_sha256": "b134e78904500b48520dc0186e2a6d127fc2fecb67a2a236f22c5c18a8ebeb99",
+      "checkpoints": 5
+    },
+    {
+      "id": "076",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-蕾 5月（video-02）",
+      "config_path": "光莉-蕾/video-02.json",
+      "config_sha256": "1eb75d1e54a98f0767079ce9269ac8344dee48404d89d9f5ae5a084d74484bc7",
+      "input_card_sha256": "1f6be5570cd40793132ebfe9c65e1609b8159d8c8ae95c8575de2d86d40cc228",
+      "checkpoints": 7
+    },
+    {
+      "id": "077",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-蕾 6月（第1/2段 · video-03）",
+      "config_path": "光莉-蕾/video-03.json",
+      "config_sha256": "057717e9f39cb804e0fe174e7b74e918d98f9502dacdcbc156fcca5b0e6ebb9d",
+      "input_card_sha256": "7b62b0eae018e02a7ff49eb44352a86f16c53ab2003683246da0838d41fce481",
+      "checkpoints": 5
+    },
+    {
+      "id": "078",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-蕾 6月（第2/2段 · video-04）",
+      "config_path": "光莉-蕾/video-04.json",
+      "config_sha256": "6203e26db199ba3d476bcfa131a8426431a1d74f733bc85530d8465dfc9026c9",
+      "input_card_sha256": "f3dbff5999b8edd643644f6665746762f21e10b6061f96a8b776f48ac4b7ddae",
+      "checkpoints": 1
+    },
+    {
+      "id": "079",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-蕾 7月（第1/3段 · video-05）",
+      "config_path": "光莉-蕾/video-05.json",
+      "config_sha256": "f9b2862cbb61828eeaa66e8500422de7b11d2a2a5f1c0557dc74930a9a95486e",
+      "input_card_sha256": "252d13b32030c425bff1a859241f1f9bb8718a0dcf1aef6abe43b091e3db3883",
+      "checkpoints": 7
+    },
+    {
+      "id": "080",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-蕾 7月（第2/3段 · video-06）",
+      "config_path": "光莉-蕾/video-06.json",
+      "config_sha256": "68990894b0c2a41480ef612687d3dde4821e270190855f2d3f84699d6ed43e47",
+      "input_card_sha256": "9a4c349b86349206c606baa256c62761c584fb7a98192fb39639b71ed82f64c9",
+      "checkpoints": 1
+    },
+    {
+      "id": "081",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-蕾 7月（第3/3段 · video-07）",
+      "config_path": "光莉-蕾/video-07.json",
+      "config_sha256": "54fdec4eda25636880aab91a60bf7f34182a92fd904d27828e2ab7da0f66c9c5",
+      "input_card_sha256": "d78cfd028cc7a09e046f94e994238f4dc584b7d8ea2a3b3f58c3412470a3868a",
+      "checkpoints": 1
+    },
+    {
+      "id": "082",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-夜夜 4月（video-01）",
+      "config_path": "光莉-夜夜/video-01.json",
+      "config_sha256": "6009e3a3fd4ab1183fd3e921dcb6c3d50d265669c643aedff38a2578327aeca8",
+      "input_card_sha256": "b134e78904500b48520dc0186e2a6d127fc2fecb67a2a236f22c5c18a8ebeb99",
+      "checkpoints": 9
+    },
+    {
+      "id": "083",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-夜夜 5月（video-02）",
+      "config_path": "光莉-夜夜/video-02.json",
+      "config_sha256": "b548779c5c134c99403f655e44be89adcd5d17ffa95a5c2bb17645694945ded1",
+      "input_card_sha256": "7aa0953db0149ccbeeead9860504c78e663d131bb3b6ab542610c364055faa9b",
+      "checkpoints": 4
+    },
+    {
+      "id": "084",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-夜夜 6月（video-03）",
+      "config_path": "光莉-夜夜/video-03.json",
+      "config_sha256": "fad380e3a838014c9c5574023e82a0b0305be72c295ff676eb6e46575145d8c2",
+      "input_card_sha256": "a1a3d55066ad2314d4fe9f978cc938dd8977e27899d71e46a945f8ddaa767fd7",
+      "checkpoints": 8
+    },
+    {
+      "id": "085",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-夜夜 7月（第1/2段 · video-04）",
+      "config_path": "光莉-夜夜/video-04.json",
+      "config_sha256": "17e3dd8c403c4785adc9cb4df3d4cb0d9f0fff93540579c2249acf651d4814fb",
+      "input_card_sha256": "294bb8a23cd316d636ba5a53ae80e1f163954ed44ed56a5bb63efd7fd8aee7c7",
+      "checkpoints": 3
+    },
+    {
+      "id": "086",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-夜夜 7月（第2/2段 · video-05）",
+      "config_path": "光莉-夜夜/video-05.json",
+      "config_sha256": "d6363e24071579c7c3c7c6ecb3929822b1e0edc90a492ac5624a9a33fdddac14",
+      "input_card_sha256": "c72ad922a9cae2474e15705232720eaacebca3ca857c9edf945042904ca27e7f",
+      "checkpoints": 2
+    },
+    {
+      "id": "087",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-千华留 4月（video-01）",
+      "config_path": "光莉-千华留/video-01.json",
+      "config_sha256": "caa6fd0780a45de1b3627fa25e7670527009cbd15c15410b6c4700af02b045ea",
+      "input_card_sha256": "b134e78904500b48520dc0186e2a6d127fc2fecb67a2a236f22c5c18a8ebeb99",
+      "checkpoints": 6
+    },
+    {
+      "id": "088",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-千华留 5月（video-02）",
+      "config_path": "光莉-千华留/video-02.json",
+      "config_sha256": "bef7ec4f4c1098c43004efe0c33397647bc528fae494b3df75b580717f1c5fff",
+      "input_card_sha256": "963acfaf96f5369b5fcbe84e31540e6076b3df5b01f56a1f966ce2305214d99c",
+      "checkpoints": 3
+    },
+    {
+      "id": "089",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-千华留 6月（video-03）",
+      "config_path": "光莉-千华留/video-03.json",
+      "config_sha256": "95425fce698392691d8c016c8ae1746cb8a5f779020e70c7ed4443a0fbf49868",
+      "input_card_sha256": "c5f9aef983bdd19aac1649696be49be25c1b57b9046f46b4e0e1f7f747d206bd",
+      "checkpoints": 7
+    },
+    {
+      "id": "090",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-千华留 7月（第1/2段 · video-04）",
+      "config_path": "光莉-千华留/video-04.json",
+      "config_sha256": "d0afb862ff7e85c4a236f20684db2742946407211894a71026b814b054d8e5cf",
+      "input_card_sha256": "8df51fd1d3b8c4054a6c2af04fa4e6cb7c867704c6c00ecbfecbb7d1690df310",
+      "checkpoints": 1
+    },
+    {
+      "id": "091",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-千华留 7月（第2/2段 · video-05）",
+      "config_path": "光莉-千华留/video-05.json",
+      "config_sha256": "1fa102e822761112696482dc123bd07f21dc7948ae61804d9d8e1840a79ee14b",
+      "input_card_sha256": "0b94d48bdf8fbc6dbc1a7baf888d590f6d684f0a28483ec23e1fba6c8913b0a0",
+      "checkpoints": 2
+    },
+    {
+      "id": "092",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-柠檬 4月（video-01）",
+      "config_path": "光莉-柠檬/video-01.json",
+      "config_sha256": "d7625613ba094162deb1c8817eec4bca7ce18d7b665a6c7111e7081be5e544a5",
+      "input_card_sha256": "b134e78904500b48520dc0186e2a6d127fc2fecb67a2a236f22c5c18a8ebeb99",
+      "checkpoints": 6
+    },
+    {
+      "id": "093",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-柠檬 5月（video-02）",
+      "config_path": "光莉-柠檬/video-02.json",
+      "config_sha256": "8b4dec39223fd16e19af8838537948ef7f5bf3b207ed9e8b7100d7c8116cd75c",
+      "input_card_sha256": "71c12167206ef73fbfb49a2a6b8dc4a7e7af40de9c706ffde19ebfa962f53c84",
+      "checkpoints": 5
+    },
+    {
+      "id": "094",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-柠檬 6月（video-03）",
+      "config_path": "光莉-柠檬/video-03.json",
+      "config_sha256": "55bc0c1a0387eab4fcb5be0ec2c4abfc78bf3821522d7cfef2b371680ac230c3",
+      "input_card_sha256": "9e3eb059137731afb0ae0e0eb0cd1437167b326b926f241765931d700a80efde",
+      "checkpoints": 9
+    },
+    {
+      "id": "095",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-柠檬 7月（第1/2段 · video-04）",
+      "config_path": "光莉-柠檬/video-04.json",
+      "config_sha256": "6f4765373f6485fd394c6e652312971138dd24e7dcf6a9ebedb850b0ac142696",
+      "input_card_sha256": "5ba999908d453cc510800194a13b6e098fdde2e2d57865dd98322008d83a623a",
+      "checkpoints": 1
+    },
+    {
+      "id": "096",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-柠檬 7月（第2/2段 · video-05）",
+      "config_path": "光莉-柠檬/video-05.json",
+      "config_sha256": "78f10b4512d6b36c8dd563bfeab9601cb817c59032ce82f38e9cac5b76b5c38b",
+      "input_card_sha256": "455819ed04107702ee14e3c0dc18c4b08cae2611992236e34d9dd6e893ba230a",
+      "checkpoints": 5
+    },
+    {
+      "id": "097",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-笼女 4月（video-01）",
+      "config_path": "光莉-笼女/video-01.json",
+      "config_sha256": "189f16a5ffc61fd10afad54ceb5bae14b453d168e8a41182c9ce1da93e80a620",
+      "input_card_sha256": "b134e78904500b48520dc0186e2a6d127fc2fecb67a2a236f22c5c18a8ebeb99",
+      "checkpoints": 5
+    },
+    {
+      "id": "098",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-笼女 5月（video-02）",
+      "config_path": "光莉-笼女/video-02.json",
+      "config_sha256": "950ed01fef906a9e7483c5c41a27ef9f59da6683336152f199b299f4900c9c49",
+      "input_card_sha256": "1643dd8aff642137b94cecc63b1898ba4e10668fa491ce38d07d67ed2fbb4b0d",
+      "checkpoints": 6
+    },
+    {
+      "id": "099",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-笼女 6月（video-03）",
+      "config_path": "光莉-笼女/video-03.json",
+      "config_sha256": "3b47e7ba81033f1e5d3fee2a274eb01e5c0a22e6f5b008333bc9563aa0d92dfe",
+      "input_card_sha256": "5304747ab2cdffd1dda985f4c683d41e802150cabf36ba3ab2d1a17b43028194",
+      "checkpoints": 5
+    },
+    {
+      "id": "100",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-笼女 7月（第1/2段 · video-04）",
+      "config_path": "光莉-笼女/video-04.json",
+      "config_sha256": "fc6e679f31001e91365537cd6367f37804ccbf61bf2fd38cff64a04895c4bbd5",
+      "input_card_sha256": "f1fd011f6357f5eb54edc0517226809e1d84919a2472a5c8d93b11c237f41315",
+      "checkpoints": 5
+    },
+    {
+      "id": "101",
+      "protag": "光莉",
+      "category": "pair",
+      "title": "光莉-笼女 7月（第2/2段 · video-05）",
+      "config_path": "光莉-笼女/video-05.json",
+      "config_sha256": "a6004730deaca10c68553a46eeb692293ba7bbbabeba51d597c28c27f22e149a",
+      "input_card_sha256": "3f43717d7e49b98fd389e6b2b1b72dc71685b2ea0104c94f5f2763dcda6213d4",
+      "checkpoints": 3
+    },
+    {
+      "id": "102",
+      "protag": "光莉",
+      "category": "normal_ending",
+      "title": "光莉 7月 普通结局（女孩模式）",
+      "config_path": "特殊结局/光莉-普通结局/video-01.json",
+      "config_sha256": "2e0caf81eeb23233d63c12e4a1afa3b5b5e84b8473682672b9bd897d83402c89",
+      "input_card_sha256": "f4103d2f6bc5e57e6a36bc88d09929d72bbed7d47a5050f78ece633d66b55c18",
+      "checkpoints": 1
+    },
+    {
+      "id": "103",
+      "protag": "光莉",
+      "category": "brother_ending",
+      "title": "光莉 7月 哥哥结局（男孩模式）",
+      "config_path": "特殊结局/光莉-哥哥结局/video-01.json",
+      "config_sha256": "a0b85dd114b3685015962eafba9f716e7a2ce5dc3de8aea79a5249086be6bca0",
+      "input_card_sha256": "d2f91c882d3ae7f689f782dffc4c060e288a28befab7e7d80f98255cac285f64",
+      "checkpoints": 1
+    },
+    {
+      "id": "104",
+      "protag": "绊奈",
+      "category": "common",
+      "title": "绊奈 共通线（女孩模式 · 序章+4月1周）",
+      "config_path": "共通/绊奈-序章/video-01.json",
+      "config_sha256": "59233b2c25474052b247049c1a63946952167ea5338b967b992e83f5dc8fa4ca",
+      "input_card_sha256": "0d863771a4d8454d2d76b1226b645261848a8d234e317072d8e417c7b5810c03",
+      "checkpoints": 1
+    },
+    {
+      "id": "105",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-静马 4月（video-01）",
+      "config_path": "绊奈-静马/video-01.json",
+      "config_sha256": "cc303024176d6220fe6dfb7556fbfa23c6cc22fa332f1a12e5cfb4cc720cb4a8",
+      "input_card_sha256": "ed1b9e7e374a07fc4ff37955fd354056c8650e382375f0f98a3ed1626ad37ca0",
+      "checkpoints": 6
+    },
+    {
+      "id": "106",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-静马 5月（第1/2段 · video-02）",
+      "config_path": "绊奈-静马/video-02.json",
+      "config_sha256": "738644a5278cf7235fa3806edac25fa43bb3f516bf1ffab9b7a18c8c104b0d55",
+      "input_card_sha256": "00083a545d573d804e1bfa96e4d3501135fd539d53d3d647e0c80f8c21ee9007",
+      "checkpoints": 4
+    },
+    {
+      "id": "107",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-静马 5月（第2/2段 · video-03）",
+      "config_path": "绊奈-静马/video-03.json",
+      "config_sha256": "793ca0bdcabcba20f5b64d22f337918273b1e69dc62bb162fed5ee2ac6dedf90",
+      "input_card_sha256": "7dcc9ac286c0f49e1241ecde619085fe8016df05dbb0ca3b631f0860c4a04168",
+      "checkpoints": 6
+    },
+    {
+      "id": "108",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-静马 6月（video-04）",
+      "config_path": "绊奈-静马/video-04.json",
+      "config_sha256": "e50e2c4842ecc45e66c6674fbd769f6b080eb0c7141bb3b1336b30d86040dac2",
+      "input_card_sha256": "924d7394165ad9dcc1ec236294abe3259c6f34accf70b45e7f2a72c3c2934d37",
+      "checkpoints": 6
+    },
+    {
+      "id": "109",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-静马 7月（第1/2段 · video-05）",
+      "config_path": "绊奈-静马/video-05.json",
+      "config_sha256": "5ed3b1144d2c720a813b53fc6adc5e0391c08a7f42255137773c6a70c7e2b4af",
+      "input_card_sha256": "10d1ae1fc72269d0116bf614bbf16cddeb140c1dac0dd51feb5ac0170e7e5692",
+      "checkpoints": 4
+    },
+    {
+      "id": "110",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-静马 7月（第2/2段 · video-06）",
+      "config_path": "绊奈-静马/video-06.json",
+      "config_sha256": "9817dfdf1659ba27cd70c9206f52ddd063ad7138b5bd175aacd8183b338c078c",
+      "input_card_sha256": "6305661f7d3de678bc097c85708edeaf98bc88f97749a319cf7c5e9b9f4f129f",
+      "checkpoints": 2
+    },
+    {
+      "id": "111",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-千代 4月（video-01）",
+      "config_path": "绊奈-千代/video-01.json",
+      "config_sha256": "9e147cea37dde7b7dee0b77e55779a40a99417684bd27aa0523ce801cccd5ab1",
+      "input_card_sha256": "ed1b9e7e374a07fc4ff37955fd354056c8650e382375f0f98a3ed1626ad37ca0",
+      "checkpoints": 7
+    },
+    {
+      "id": "112",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-千代 5月（video-02）",
+      "config_path": "绊奈-千代/video-02.json",
+      "config_sha256": "f194f00bd4e5f8ba81f4e0b15800756f212ea57ac96af41080864ba85cdc2e86",
+      "input_card_sha256": "085e25366f3bc38753624c83915c48b2ad05896d2b9f239f6fce3d8347f963be",
+      "checkpoints": 8
+    },
+    {
+      "id": "113",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-千代 6月（第1/2段 · video-03）",
+      "config_path": "绊奈-千代/video-03.json",
+      "config_sha256": "1109e6ebe4ca012fdabcb427035ef3b41d63132dd6c164f5c43ccb18fcaed0d8",
+      "input_card_sha256": "25abc8ef2fbfa5f1447618d54bd2f7866b74f6d658e98eb8f0261d19e3f51a5a",
+      "checkpoints": 1
+    },
+    {
+      "id": "114",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-千代 6月（第2/2段 · video-04）",
+      "config_path": "绊奈-千代/video-04.json",
+      "config_sha256": "877a36fc3f0fa67f25f2644271165471b0bf9dd7bf3af6447a01ddc382c386f6",
+      "input_card_sha256": "d5a167ec30d06f22ef5e9a6f58df08f83071096b85237b2cbce301b0df889ea5",
+      "checkpoints": 9
+    },
+    {
+      "id": "115",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-千代 7月（第1/2段 · video-05）",
+      "config_path": "绊奈-千代/video-05.json",
+      "config_sha256": "dce7a08a58d265f1c9aea5a5c8cc4ae7d00b519d07ceaa04d3c8ec18419c9d5c",
+      "input_card_sha256": "b38b36194f93b7f708e35315da2fad35a983d1e3a0de847bd8cb4e7c202cd8ce",
+      "checkpoints": 2
+    },
+    {
+      "id": "116",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-千代 7月（第2/2段 · video-06）",
+      "config_path": "绊奈-千代/video-06.json",
+      "config_sha256": "4264a2af5e6556d33eeff7ff1cc5b8e930812fe85d88c182c60a3e99476ffe5a",
+      "input_card_sha256": "96336cab4ca62bb699c0a7a027e269f6cf3f0c852bab4e6bb07a6e50bba136a3",
+      "checkpoints": 2
+    },
+    {
+      "id": "117",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-玉青 4月（第1/2段 · video-01）",
+      "config_path": "绊奈-玉青/video-01.json",
+      "config_sha256": "d062c8d4a1e39408dc763e5778f7f8966e7f3931442e53d01d7dcb36642431e0",
+      "input_card_sha256": "ed1b9e7e374a07fc4ff37955fd354056c8650e382375f0f98a3ed1626ad37ca0",
+      "checkpoints": 4
+    },
+    {
+      "id": "118",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-玉青 4月（第2/2段 · video-02）",
+      "config_path": "绊奈-玉青/video-02.json",
+      "config_sha256": "36ff102999bfc1f47270719cc27b4353e0f2539772a077f9ffeda0e03d5e7e79",
+      "input_card_sha256": "d35b6dc9fa98dbb3d589de33854236a7a03bb797861740c3830f7b678cb15a6e",
+      "checkpoints": 3
+    },
+    {
+      "id": "119",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-玉青 5月（video-03）",
+      "config_path": "绊奈-玉青/video-03.json",
+      "config_sha256": "168631819a869a6709ee4227e50ccdbb51262068b6a9440e378c87c6a0901c3b",
+      "input_card_sha256": "be197f4c24fed9c314af1646630f19b2e68527fe1d735949fcbcc16f3713d895",
+      "checkpoints": 6
+    },
+    {
+      "id": "120",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-玉青 6月（video-04）",
+      "config_path": "绊奈-玉青/video-04.json",
+      "config_sha256": "5c611c18dd94d39cd5588acfc8c658f1e271c419461c1deff84ce69881b574f0",
+      "input_card_sha256": "54b55ddb54b550c7651c39250062c1bf3dd56f135183240238689896bdd308f6",
+      "checkpoints": 3
+    },
+    {
+      "id": "121",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-玉青 7月（video-05）",
+      "config_path": "绊奈-玉青/video-05.json",
+      "config_sha256": "a625aa84321d6363ca32040c9c01d69c1f860502296c3308c3c66ee06feafed6",
+      "input_card_sha256": "7732f45b4a134d963f94ab3e90e9110d15f0c1b5dd189bc28b9c10b3e2b66130",
+      "checkpoints": 5
+    },
+    {
+      "id": "122",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-天音 4月（video-01）",
+      "config_path": "绊奈-天音/video-01.json",
+      "config_sha256": "abebd4ef4e11a1287fbe02d027b790834703d0f5885e970418232a3a0108a995",
+      "input_card_sha256": "ed1b9e7e374a07fc4ff37955fd354056c8650e382375f0f98a3ed1626ad37ca0",
+      "checkpoints": 7
+    },
+    {
+      "id": "123",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-天音 5月（video-02）",
+      "config_path": "绊奈-天音/video-02.json",
+      "config_sha256": "1c1aab0ab28ed6deaf8dbcc2ce58c123db9269ab4ff317d2de8e374d01391162",
+      "input_card_sha256": "f7227d6704d4d53870fe5721a87b6ae50e3f31d2e2d971e91ef70ca0fb39a143",
+      "checkpoints": 5
+    },
+    {
+      "id": "124",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-天音 6月（video-03）",
+      "config_path": "绊奈-天音/video-03.json",
+      "config_sha256": "ee26aa6f075ffa6381a0804b76361eef41ecf299d3d5847871f67e21eceebc23",
+      "input_card_sha256": "a1b7c4c525e94db13a6fd510ea748e141422966ecb0b1741af9030942a02edfc",
+      "checkpoints": 4
+    },
+    {
+      "id": "125",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-天音 7月（第1/2段 · video-04）",
+      "config_path": "绊奈-天音/video-04.json",
+      "config_sha256": "27f4789565b906b1a9dd1d371c1dee15c11c633dfac535dbb89836a0f82a95a1",
+      "input_card_sha256": "b380e7185a4fe9717cc17d553c1453b4e43d4ef6b647b0a0d34abf69af088094",
+      "checkpoints": 4
+    },
+    {
+      "id": "126",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-天音 7月（第2/2段 · video-05）",
+      "config_path": "绊奈-天音/video-05.json",
+      "config_sha256": "3837f0c2299b09e7921dfa969c77711741b06ee693ebb2cdf0271064030f555f",
+      "input_card_sha256": "154549b43ddca342f356b36ede108e0275f9c81b3a41a3dab1aa5883dd5416b2",
+      "checkpoints": 2
+    },
+    {
+      "id": "127",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-蕾 4月（video-01）",
+      "config_path": "绊奈-蕾/video-01.json",
+      "config_sha256": "2dd55c7d2f9288174cfd0701fd9b07ddb8d7313ebd8e5741805b49a122b1d253",
+      "input_card_sha256": "ed1b9e7e374a07fc4ff37955fd354056c8650e382375f0f98a3ed1626ad37ca0",
+      "checkpoints": 6
+    },
+    {
+      "id": "128",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-蕾 5月（video-02）",
+      "config_path": "绊奈-蕾/video-02.json",
+      "config_sha256": "ce9900b648a965c2662219b6d5479d17b1a70fa1b81ea9081533ae72b308b6f5",
+      "input_card_sha256": "775c77b2006feee91cc2c3e31abc5a7b880d7eb8c082b913debf65cd8aecd3a9",
+      "checkpoints": 6
+    },
+    {
+      "id": "129",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-蕾 6月（video-03）",
+      "config_path": "绊奈-蕾/video-03.json",
+      "config_sha256": "138f58d240dfde4f3ef5e726b0551ecacb6f3822802f29c78d0939ae14ca3e0d",
+      "input_card_sha256": "1d9b0dac0cba1ee1254264341d3e0d396c388b471506a733c8bda1aca85cfef1",
+      "checkpoints": 9
+    },
+    {
+      "id": "130",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-蕾 7月（第1/2段 · video-04）",
+      "config_path": "绊奈-蕾/video-04.json",
+      "config_sha256": "d72abd109b8269790799b3d2fd5a45709be0c7cad114a203be3ffedb20bf99d7",
+      "input_card_sha256": "cd879757a2f411061700c6a88422fff132668460032646b9b8dbf3689d526f14",
+      "checkpoints": 2
+    },
+    {
+      "id": "131",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-蕾 7月（第2/2段 · video-05）",
+      "config_path": "绊奈-蕾/video-05.json",
+      "config_sha256": "c7fe043ee56a1490a4f7e4581c3e344fef20ec0dee51455ef305493f12090fbf",
+      "input_card_sha256": "bfb3668c2789a0743908a661a4c204b6b47c3d41c3b982d3e9ad8493faf089e5",
+      "checkpoints": 3
+    },
+    {
+      "id": "132",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-夜夜 4月（video-01）",
+      "config_path": "绊奈-夜夜/video-01.json",
+      "config_sha256": "fec0c3fed75a8f746834338643007869044e40e20fe888b3c438311270f45daa",
+      "input_card_sha256": "ed1b9e7e374a07fc4ff37955fd354056c8650e382375f0f98a3ed1626ad37ca0",
+      "checkpoints": 4
+    },
+    {
+      "id": "133",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-夜夜 5月（video-02）",
+      "config_path": "绊奈-夜夜/video-02.json",
+      "config_sha256": "2fae6ffcd980790f453ca57d25ea9dd2610a95085b01e35cd901b5567a48b462",
+      "input_card_sha256": "c2d4581ebb5735629b368878beedf5686048b7f32e01de257886978b6f72d718",
+      "checkpoints": 5
+    },
+    {
+      "id": "134",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-夜夜 6月（video-03）",
+      "config_path": "绊奈-夜夜/video-03.json",
+      "config_sha256": "870a68460b4e3469c75b1ced156b35291b6e26b522772645833fd4381495ccbe",
+      "input_card_sha256": "c7607ab3986eca6d02c5afd3455a157d06f8f898052140568c643ae33ea6e5dd",
+      "checkpoints": 7
+    },
+    {
+      "id": "135",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-夜夜 7月（第1/2段 · video-04）",
+      "config_path": "绊奈-夜夜/video-04.json",
+      "config_sha256": "ab5bcf35ef6a00c1d152898835e85f9b3635a8cb084e9a15b84b14e3eff39854",
+      "input_card_sha256": "e85127e16f862bc9d6396359073a53a4861ce05c59f5eeaa9b42af247fa57683",
+      "checkpoints": 4
+    },
+    {
+      "id": "136",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-夜夜 7月（第2/2段 · video-05）",
+      "config_path": "绊奈-夜夜/video-05.json",
+      "config_sha256": "699cc97fd6a9cc86760c4fd8db7e46b1999644f499544364dd2af522af6b1f9a",
+      "input_card_sha256": "2fb715ec3aa1b50ecc12ab9861d0484cddc40ac751ef2fc470f133fd578f2134",
+      "checkpoints": 2
+    },
+    {
+      "id": "137",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-千华留 4月（video-01）",
+      "config_path": "绊奈-千华留/video-01.json",
+      "config_sha256": "da657f39424ba7453a26665dd180a2467450c3b8e4eb7632fd7073a93861880c",
+      "input_card_sha256": "ed1b9e7e374a07fc4ff37955fd354056c8650e382375f0f98a3ed1626ad37ca0",
+      "checkpoints": 11
+    },
+    {
+      "id": "138",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-千华留 5月（video-02）",
+      "config_path": "绊奈-千华留/video-02.json",
+      "config_sha256": "baed13a006faa05ecfee3147997397517f73dba2595d824123908604eb8e45ca",
+      "input_card_sha256": "61f43093d5c0c63c7a22a0cc3d0e392ea7dd0b158f0637a61bcbba1871e82f56",
+      "checkpoints": 6
+    },
+    {
+      "id": "139",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-千华留 6月（video-03）",
+      "config_path": "绊奈-千华留/video-03.json",
+      "config_sha256": "8890a50d5ad301ee29b48b5306fc50151ec4fec43a9b21e252850c9bf4b7d969",
+      "input_card_sha256": "fc186c58f4a245a2dc6e24eb181b83688f98f76de2f685f78e5e837de9fec6d7",
+      "checkpoints": 7
+    },
+    {
+      "id": "140",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-千华留 7月（第1/2段 · video-04）",
+      "config_path": "绊奈-千华留/video-04.json",
+      "config_sha256": "0c382691837ccfe95445edd9beee5cecb828785f139b490cc6a1e699455ed15a",
+      "input_card_sha256": "e191d34e4f0fad94ffa3c9176af139f7a22cb1413a422836b9961d6ea9e113b4",
+      "checkpoints": 1
+    },
+    {
+      "id": "141",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-千华留 7月（第2/2段 · video-05）",
+      "config_path": "绊奈-千华留/video-05.json",
+      "config_sha256": "038faf89861448c1429181f173c1ba071673f52245fe52014e91d87d55e17f9b",
+      "input_card_sha256": "6669561c444092d786315350c72b62b7ae6cb89781944df5326a75b6fbac48e9",
+      "checkpoints": 2
+    },
+    {
+      "id": "142",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-柠檬 4月（video-01）",
+      "config_path": "绊奈-柠檬/video-01.json",
+      "config_sha256": "ba0398f3bdcdfa2c997411da4e80da8c5cfc1b0a6575708dc72f1a80d875583a",
+      "input_card_sha256": "ed1b9e7e374a07fc4ff37955fd354056c8650e382375f0f98a3ed1626ad37ca0",
+      "checkpoints": 8
+    },
+    {
+      "id": "143",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-柠檬 5月（video-02）",
+      "config_path": "绊奈-柠檬/video-02.json",
+      "config_sha256": "40012a9f8901814afa111a49b7d9b679f3c9949d671cc9b6765c84ee239317ee",
+      "input_card_sha256": "0da87f8e188767661d7937f347e72b205fb7249fe75151004e029bbc2ff95cc5",
+      "checkpoints": 7
+    },
+    {
+      "id": "144",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-柠檬 6月（第1/2段 · video-03）",
+      "config_path": "绊奈-柠檬/video-03.json",
+      "config_sha256": "c0c5d958f0ee93a10752650a227fb42ce4e9898afdd17ee7d16f2fc3db7ea4f1",
+      "input_card_sha256": "790fe53b0e03212c713386ed25c558fe92fe12f5375e252fd7e9bebcfcbd319e",
+      "checkpoints": 3
+    },
+    {
+      "id": "145",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-柠檬 6月（第2/2段 · video-04）",
+      "config_path": "绊奈-柠檬/video-04.json",
+      "config_sha256": "052ec31952ac800b32f960c131652e5a37d225d90e3822fd3271895d7401d0b6",
+      "input_card_sha256": "8e25191fd7de78db027d1ca85a8ad19b9d45adf5a2f93fbc33655b8ca4093716",
+      "checkpoints": 7
+    },
+    {
+      "id": "146",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-柠檬 7月（video-05）",
+      "config_path": "绊奈-柠檬/video-05.json",
+      "config_sha256": "f90c6890f98934c15d5d22bf06fd65c5cae4007f26a95eb0e1a9bd519e90828c",
+      "input_card_sha256": "65e36c7a664a52f84ad07458a45717a47afee16410aba9c81a9715326e49345a",
+      "checkpoints": 4
+    },
+    {
+      "id": "147",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-笼女 4月（video-01）",
+      "config_path": "绊奈-笼女/video-01.json",
+      "config_sha256": "a5b38148194a840fd0ad9c196fb8cf659d568a0c16d1e0613e0ae3fd58d432e9",
+      "input_card_sha256": "ed1b9e7e374a07fc4ff37955fd354056c8650e382375f0f98a3ed1626ad37ca0",
+      "checkpoints": 6
+    },
+    {
+      "id": "148",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-笼女 5月（video-02）",
+      "config_path": "绊奈-笼女/video-02.json",
+      "config_sha256": "414cebbdbf5193fd4fdc4f74e4756d28392b6632f2a3df66499f5635ec2ec7bd",
+      "input_card_sha256": "6dd38549637b5267c83972258fa56526cc246241bba193546aa5d87ab8e1b852",
+      "checkpoints": 8
+    },
+    {
+      "id": "149",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-笼女 6月（video-03）",
+      "config_path": "绊奈-笼女/video-03.json",
+      "config_sha256": "0c762b3ec8a0bfe9cb16bb407f17f389d0f7586cc55fd67868730f07325d0f30",
+      "input_card_sha256": "8441174598b7255a3d63e53ba13e5a3eaace3ad3d4b82c886f91bd77f29282a5",
+      "checkpoints": 7
+    },
+    {
+      "id": "150",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-笼女 7月（第1/2段 · video-04）",
+      "config_path": "绊奈-笼女/video-04.json",
+      "config_sha256": "65ca169348aee76f72f7382bff0cd32c56fc5f4f4471f0cb852a2793361d4614",
+      "input_card_sha256": "5b1cd6711b661fcbe05142f2e6d1fe292bb7ffa683c55f28303ec8796b066e78",
+      "checkpoints": 4
+    },
+    {
+      "id": "151",
+      "protag": "绊奈",
+      "category": "pair",
+      "title": "绊奈-笼女 7月（第2/2段 · video-05）",
+      "config_path": "绊奈-笼女/video-05.json",
+      "config_sha256": "dc6b92a3fa2109ea9c6416250b0b46d9913d2f6c7edfdee2f1f9fb5e52efd471",
+      "input_card_sha256": "f667ae9f6f212f15ef959e21497512a5d4d7f2576e8f4a0346c3dba5d4f1a983",
+      "checkpoints": 1
+    },
+    {
+      "id": "152",
+      "protag": "绊奈",
+      "category": "normal_ending",
+      "title": "绊奈 7月 普通结局（女孩模式）",
+      "config_path": "特殊结局/绊奈-普通结局/video-01.json",
+      "config_sha256": "0d1b3ac52d2f13908d88bfc8fb8fb222cde54901d0731a0619775b8ed87700ce",
+      "input_card_sha256": "d8ede450f22987193951ad89521b9d1ddfa8a67fa80b80afe9acbc209ac84b26",
+      "checkpoints": 1
+    },
+    {
+      "id": "153",
+      "protag": "绊奈",
+      "category": "brother_ending",
+      "title": "绊奈 7月 哥哥结局（男孩模式）",
+      "config_path": "特殊结局/绊奈-哥哥结局/video-01.json",
+      "config_sha256": "42d3a0a4aaa52b57cd6517a892c0e3c533d2825297bd1bb2f95b92c8191f01dc",
+      "input_card_sha256": "082ff0661993552b1f382296582880095f4c587ac477d286936e44792200f029",
+      "checkpoints": 1
+    }
+  ]
+}
